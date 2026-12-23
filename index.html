@@ -1,0 +1,532 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Piano pas à pas</title>
+<meta name="claude:search" content="Application pour apprendre à lire les notes et à jouer du piano à une main : la note à jouer s'affiche sur la portée et sur le clavier, et chaque bonne touche fait avancer le morceau. Leçons, exercices de lecture au hasard et plus de cent mélodies, à l'écran, au clavier d'ordinateur, au micro ou en MIDI. Partition blanche au-dessus d'un clavier noir laqué, pensée pour un écran horizontal.">
+<meta name="theme-color" content="#a50d26"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Mus;src:url(data:font/woff;base64,d09GRgABAAAAAAa4AA4AAAAAB/AAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAGRAAAABYAAAAWABEABkdQT1MAAAZcAAAAIAAAACBEdkx1R1NVQgAABnwAAAA8AAAAPADA9ZFPUy8yAAAEjAAAAE0AAABgyMtZimNtYXAAAATcAAAAVAAAAHgAIrlOZ2FzcAAABjwAAAAIAAAACAAAABBnbHlmAAABRAAAAqEAAAL63xb93mhlYWQAAAQYAAAANgAAADYnRUaoaGhlYQAABGwAAAAgAAAAJAhkBchobXR4AAAEUAAAABwAAAAcC3IBi2xvY2EAAAQIAAAAEAAAABAB+wLrbWF4cAAAA+gAAAAdAAAAIAAwASBuYW1lAAAFMAAAAPUAAAHqKBRBBXBvc3QAAAYoAAAAEwAAACD/nwAyeJw1Us1P03AYfvsbtLC1Y12/YF8dK2vHNtqt7a9lIAjOuUACjM/IYhQUMy8SQogJotEQrwaJMSaaGE08+AfoSW7z4sF48eSRg8Y/wUTQtMTDk7wfT97keZ4XEJh/P8Nv1IIwxAE4i3UsUxR4kqJIknIdx3UcbKtKhqRMOWukbTVd41IhOTYQDIViPRGZRK3Tu9nCYNqJj0bkcDVhRLl0ONEn8eDdVuCY+AEUhAA4VsEUawkSpoRj+bB/e4c4d/LzWxbxX9sPkw/A53cTHHECcZABXExhF1uCD4HyoWAf2MWUsG4YclUul8tluSobh1X9gN5gPh1F2h9DN8IHdIs+eh9tH9Et9Ql7AB1gnm6jZ50OTEMT1mEfgFBVbDvuOLJMSfQkk5TkeOp9+aKUQt5Myfi0M1MURbRMB9s60kglo/kbxx0P+A6FkcCLnOeWqlB+I4mSKPCUjnyaRpICL3oHXGIkHGVoJm9Ee/MCr05ZSg/fObZWmZvr7CVJVF607IaOy3ls5oKx4dpsFx9CGX1loXFlYfeyZJdSYrx3SOGZN9eL07ocLyVjHMP0BNUxRTmfS+7cvnhnmh+UAv34lmMsKrm6vlzYqNQf3zPeIVTbqs7sJdn7KSXGmnNFrTZUmhjLDzha8xJbadihoGm+vdZ89WiZnlxazgzki1NNI23/+ZXfL9TzHaTmyn04QpMUGQh0m/VcoTEReX71w+rkVq2LBCDAgj3CCmx6CXKSL1mivP85K868lLDmYFt7+tp0SnakqCYScYmpXXDUVOnFzYnAZnt0pZidHxcT2Vi6EuPMhVIhJ6EvqzNj80CASTDEMPoOAgDH+Qn9D4jiLdO1Ai/XBBwrjOTkZDZIu2Z0l2CIJS6iFxJaVhZZcuV0Fv4BJjuMaQAAAHicY2BkYGBgZ7jPoMhgz8DCAOIhADMDIwAfTAFRAAAAAAAAAAAuAEYAdAEoAVkBfQABAAAAAgEGw70yYl8PPPUADwPoAAAAAN46yusAAAAA5vI2LP2H/TsFbQZtAAAABgACAAAAAAAAAlgAXgErADIBFAAyAUUAMgLHADIBZQAzAWoAMnicY2BkYGDN/VfEwMDa+Lf97zPWXOYXDKiAHQCqeAc1eJxjYGEyYpzAwMrAwNTFFMHAwOANoRnjGIwYnRjQABODAwMjlO3u7+/OeEAt9/9/1tx/RQwMrLmMfQwMEGkmCaZTDAwMCgwcABO5DG0AAAB4nCWLwQ2AQAgEh4AfYw3Gh7kK/OrLdi42Y2M8rQYDR7Jkh10AAxTYGf5GkWJlLja2yizv7YmA1iO+t3qw1D4Yo5lmDxDE11L+i5+IX8D0A3BYDSB4nIXPzUpCURTF8Z9pRZNG0fgSDXSQXzSIHEUDR2VERDQzMb2hXvFehd7Eh+gJeqyeIDzcrCRosOHPPmutvQ52PSoqlPawJOeCA8uct+x7y7nozHvOJcc+ct72UDjMecdRYeJSYurVTGxgKBNpqmtqitwZ6otcS2QSkRsziRd9vaC9MJcZSsykIuWQkZlKnaupGYiDYu5JVU9irGaSJz5LTGRSNWNzqVhP5cfFq/X2Vt/A3EjXTFNVXd2plraOjrbW2vftOtnw/ZUcbWju9cN/4tAu+nXrq/HK1Qj71bREMrGRhViqG3xli/DeCFP5v90nHAhLOAAAAHicY2BmAIP/cxiMGLAAACqDAdEAAAEAAf//AA8AAQAAAAwAAAAAAAAAAQAFAAIAAQABAAAAAQAAAAoAHAAeAAFERkxUAAgABAAAAAD//wAAAAAAAAABAAAACgA4ADoABURGTFQAIGN5cmwAKmdyZWsAKmxhdG4AKm11c2MAKgAEAAAAAP//AAAAAAAAAAAAAA==)}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1a1214);--ink:light-dark(#1b1416,#f7eef0);--mute:light-dark(#6d5f63,#b8a6aa);
+--panel:light-dark(#f6f1f2,#2a1e21);--line:light-dark(#d9ced1,#46343a);--acc:light-dark(#c8102e,#ff5a70);--felt:#a50d26}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Outfit,"Segoe UI",Roboto,system-ui,sans-serif;overflow:hidden}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.app{height:100vh;height:100dvh;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:8px;padding:max(8px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px))}
+h1{font-size:24px;line-height:1.05;margin:0 8px 0 0;white-space:nowrap}
+select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 10px;font-size:16px;flex:0 1 380px}
+.prog{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mute);margin-right:auto;flex:none}
+.btn{min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;flex:none}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.big{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.on{background:#c8102e;border-color:#c8102e;color:#fff}
+.score{flex:1 1 46%;min-height:0;display:flex;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));justify-content:flex-start}
+.head,.sc{height:100%}.head{flex:none}
+.sc{flex:1;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.sc::-webkit-scrollbar{display:none}
+.score svg{display:block;height:100%;max-height:300px;margin:auto 0}
+.head,.sc{display:flex;align-items:center}.sc svg{flex:none}
+.mus{font-family:Mus}.n{cursor:pointer}
+.n,.n text{fill:var(--ink)}.n .st{stroke:var(--ink)}
+.n.done{opacity:.28}.n.cur,.n.cur text{fill:var(--acc)}.n.cur .st{stroke:var(--acc)}
+.n .band{fill:transparent}.n.cur .band{fill:var(--acc);opacity:.13}
+.sl{stroke:var(--mute);stroke-width:1.1}.nm{font-weight:700;font-size:17px;text-anchor:middle}.fg{font-weight:700;font-size:15px;text-anchor:middle}
+.status{padding:4px 16px;min-height:32px;font-size:16px;color:var(--mute);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status strong{color:var(--ink)}
+.piano{flex:1 1 44%;min-height:110px;max-height:380px;background:#120c0e;border-top:10px solid #120c0e;padding:0 max(16px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));position:relative}
+.keys{position:relative;height:100%;max-width:1240px;margin:0 auto;border-top:6px solid var(--felt);touch-action:none;user-select:none;-webkit-user-select:none}
+.key{position:absolute;top:0;border:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;-webkit-tap-highlight-color:transparent;font-weight:700;line-height:1.05}
+.w{height:100%;background:linear-gradient(#e9e4e3,#fffdfb 18%,#fffdfb 88%,#e6dfdd);border-radius:0 0 7px 7px;box-shadow:inset 0 0 0 1px #b9adaf;color:#4c4044;font-size:clamp(13px,2.1vw,20px);padding-bottom:9px;z-index:1}
+.b{height:61%;background:linear-gradient(90deg,#0c0809,#3a2f32 22%,#1d1517 78%,#080506);border-radius:0 0 5px 5px;box-shadow:2px 4px 5px rgba(0,0,0,.45);color:#fff;font-size:clamp(13px,1.5vw,16px);padding-bottom:7px;z-index:2}
+.key i{font-style:normal;display:none;width:28px;height:28px;border-radius:50%;background:#fff;color:#c8102e;align-items:center;justify-content:center;margin-bottom:6px;font-size:17px}
+.key.tgt i.f{display:flex}
+.key.tgt{background:linear-gradient(#a50d26,#e8213f 40%,#e8213f);color:#fff}
+.key.hit{background:#ffc9d1;color:#5d0816}.key.bad{background:#8b8084;color:#fff}
+.done-msg{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:9;pointer-events:none}
+.done-msg span{background:#c8102e;color:#fff;font-weight:700;font-size:clamp(20px,3.4vw,34px);padding:14px 26px;border-radius:16px;text-align:center}
+.panel{position:fixed;inset:0;z-index:20;background:rgba(10,4,6,.55);display:flex;justify-content:flex-end}
+.sheet{width:min(520px,100%);height:100%;overflow-y:auto;background:var(--bg);padding:max(18px,env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 40px 20px;display:flex;flex-direction:column;gap:18px}
+.sheet h2{font-size:24px;margin:0}.sheet h3{font-size:18px;margin:0 0 6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--panel);min-height:44px;padding:0 16px;font-weight:600}.seg button.on{background:var(--ink);color:var(--bg)}
+label.chk{display:flex;gap:10px;align-items:center;min-height:44px}label.chk input{width:22px;height:22px;accent-color:#c8102e;flex:none}
+input[type=range]{width:100%;accent-color:#c8102e;min-height:32px}
+input[type=text],textarea{width:100%;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:10px 12px;font-size:16px}
+textarea{min-height:110px;margin-top:8px}
+.help{font-size:14px;color:var(--mute);margin:6px 0 0}.err{color:var(--acc);font-size:14px;font-weight:600;min-height:20px;margin:4px 0}
+.meter{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;width:0;background:#c8102e}
+@media (max-width:1080px){.btn .t{display:none}h1{display:none}}
+@media (max-height:480px){.bar{padding-top:max(4px,env(safe-area-inset-top,0px));padding-bottom:2px}.btn,select{min-height:40px}.status{min-height:22px;padding:0 16px;font-size:14px}.key i{width:24px;height:24px;font-size:15px;margin-bottom:3px}.w{padding-bottom:5px}}
+@media (max-width:600px){.bar{flex-wrap:wrap}select{flex:1 1 60%}.status{white-space:normal}.w{font-size:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="app">
+ <div class="bar">
+  <h1>Piano pas à pas</h1>
+  <select id="song" aria-label="Morceau"></select><span class="prog" id="prog">0 / 0</span>
+  <button class="btn big" id="bListen" title="Écouter le morceau"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg><span class="t">Écouter</span></button>
+  <button class="btn" id="bMic" title="Jouer sur un vrai piano, avec le micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span class="t">Micro</span></button>
+  <button class="btn" id="bHint" title="Entendre la note attendue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span class="t">Note</span></button>
+  <button class="btn" id="bRestart" title="Recommencer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/></svg><span class="t">Début</span></button>
+  <button class="btn" id="bFull" title="Plein écran horizontal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button class="btn" id="bSet" title="Réglages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+ </div>
+ <div class="score"><div class="head" id="head"></div><div class="sc" id="sc"></div></div>
+ <div class="status" id="status" role="status"></div>
+ <div class="piano"><div class="keys" id="keys"></div></div>
+</div>
+<div class="panel" id="panel" hidden><div class="sheet" role="dialog" aria-label="Réglages">
+ <div class="row" style="justify-content:space-between"><h2>Réglages</h2><button class="btn" id="bClose">Fermer</button></div>
+ <div><h3>Noms des notes</h3><div class="seg" id="segNot"><button data-v="fr">do ré mi</button><button data-v="en">C D E</button></div>
+  <label class="chk"><input type="checkbox" id="names">Écrire le nom sous chaque note</label>
+  <label class="chk"><input type="checkbox" id="knames">Écrire le nom sur les touches</label>
+  <label class="chk"><input type="checkbox" id="hint">Allumer la touche à jouer</label>
+  <p class="help">Pour progresser en lecture, décoche-les une par une.</p></div>
+ <div><h3>Tempo d'écoute : <span id="tempoV"></span></h3><input type="range" id="tempo" min="30" max="160" step="2" aria-label="Tempo">
+  <label class="chk"><input type="checkbox" id="loop">Écoute en boucle</label>
+  <label class="chk"><input type="checkbox" id="oct">Accepter la bonne note à une autre octave</label></div>
+ <div><h3>Sensibilité du micro</h3><input type="range" id="sens" min="1" max="10" aria-label="Sensibilité"><div class="meter"><i id="meter"></i></div>
+  <p class="help">Si des notes sont détectées sans que tu joues, baisse la sensibilité. Joue une seule note à la fois.</p></div>
+ <div><h3>Piano numérique (MIDI)</h3><button class="btn" id="bMidi">Connecter en USB</button><p class="help" id="midiS">Plus fiable que le micro. Chrome ou Edge, piano branché en USB.</p></div>
+ <div><h3>Clavier d'ordinateur</h3><p class="help">Touches blanches : Q S D F G H J K L M, à partir du do. Touches noires : Z E, T Y U, O P.</p></div>
+ <div><h3>Mes morceaux</h3><input type="text" id="cTitle" placeholder="Titre" aria-label="Titre"><textarea id="cNotes" aria-label="Notes" placeholder="do4 do4 do4 ré4 mi4/2 ré4/2"></textarea>
+  <p class="help">Une note par mot : <b>do4</b> ou <b>C4</b>, <b>fa#4</b>, <b>sib4</b>. Le do du milieu est do4. Durée en temps après une barre : <b>mi4/2</b>, <b>ré4/0.5</b>. Silence : <b>-/1</b>. De do3 à do7.</p>
+  <p class="err" id="cErr"></p><div class="row"><button class="btn big" id="cSave">Enregistrer</button><button class="btn" id="cNew">Nouveau</button><button class="btn" id="cDel">Supprimer</button></div></div>
+ <div><h3>À propos</h3><p class="help">Mélodies à une main. Les airs connus sont du domaine public, parfois simplifiés ou transposés. Les pièces de détente, valses, celtique, blues, orient et baroque sont des créations de l'appli kalimba. L'ordre des notes est contrôlé, pas le rythme.</p></div>
+</div></div>
+<script>
+{
+/* Méthode : 12 leçons progressives. Le chiffre après « : » est le doigt (1 = pouce … 5 = auriculaire). */
+const METHODE=[
+ {id:'l1',t:'1. Trois notes : do, ré, mi',ts:4,bpm:70,tip:'Main droite, pouce sur le do du milieu, un doigt par touche.',n:'C4:1 D4:2 E4:3/2 E4:3 D4:2 C4:1/2 C4:1 E4:3 D4:2 E4:3 D4:2 D4:2 C4:1/2'},
+ {id:'l2',t:'2. Cinq notes : do à sol',ts:4,bpm:70,tip:'La main ne bouge pas : pouce sur do, auriculaire sur sol.',n:'C4:1 D4:2 E4:3 F4:4 G4:5/2 G4:5/2 G4:5 F4:4 E4:3 D4:2 C4:1/4 C4:1 E4:3 D4:2 F4:4 E4:3 G4:5 F4:4 D4:2 C4:1/4'},
+ {id:'l3',t:'3. Sauter une touche',ts:4,bpm:70,tip:'do, mi, sol : une touche sur deux.',n:'C4:1 E4:3 G4:5 E4:3 C4:1 E4:3 G4:5/2 F4:4 D4:2 F4:4 D4:2 E4:3 C4:1 E4:3/2 G4:5 E4:3 F4:4 D4:2 E4:3 D4:2 C4:1/2'},
+ {id:'l4',t:'4. Blanches et noires',ts:4,bpm:76,tip:'Note évidée = 2 temps. Note pleine = 1 temps.',n:'E4:3/2 D4:2/2 C4:1/4 E4:3 E4:3 D4:2 D4:2 C4:1/4 G4:5/2 F4:4 E4:3 D4:2/2 E4:3 F4:4 E4:3/2 D4:2/2 C4:1/4'},
+ {id:'l5',t:'5. Les croches',ts:4,bpm:66,tip:'Note avec un crochet = un demi-temps : deux croches dans un temps.',n:'C4:1/.5 D4:2/.5 E4:3 E4:3/.5 F4:4/.5 G4:5 G4:5/.5 F4:4/.5 E4:3/.5 D4:2/.5 C4:1/2 E4:3/.5 E4:3/.5 F4:4 D4:2/.5 D4:2/.5 E4:3 C4:1/.5 E4:3/.5 D4:2 C4:1/2'},
+ {id:'l6',t:'6. La valse à trois temps',ts:3,bpm:92,tip:'Compte 1-2-3 en appuyant légèrement le premier temps.',n:'C4:1 E4:3 G4:5 G4:5/2 E4:3 F4:4 D4:2 F4:4 E4:3/3 C4:1 E4:3 G4:5 F4:4/2 D4:2 E4:3 D4:2 D4:2 C4:1/3'},
+ {id:'l7',t:'7. Passer le pouce : gamme montante',ts:4,bpm:60,tip:'Après mi (doigt 3), le pouce passe sous la main pour jouer fa.',n:'C4:1 D4:2 E4:3 F4:1 G4:2 A4:3 B4:4 C5:5 C4:1 D4:2 E4:3 F4:1 G4:2 A4:3 B4:4 C5:5'},
+ {id:'l8',t:'8. Gamme descendante',ts:4,bpm:60,tip:'Après fa (pouce), le doigt 3 passe par-dessus pour jouer mi.',n:'C5:5 B4:4 A4:3 G4:2 F4:1 E4:3 D4:2 C4:1 C5:5 B4:4 A4:3 G4:2 F4:1 E4:3 D4:2 C4:1'},
+ {id:'l9',t:'9. Arpège de do',ts:4,bpm:66,tip:'Main ouverte : 1, 2, 3, 5.',n:'C4:1 E4:2 G4:3 C5:5 C5:5 G4:3 E4:2 C4:1 C4:1 E4:2 G4:3 C5:5 G4:3 E4:2 C4:1/2'},
+ {id:'l10',t:'10. Première touche noire : fa dièse',ts:4,bpm:66,tip:'♯ (dièse) = la touche juste à droite, ici une noire. Pouce sur ré.',n:'D4:1 E4:2 F#4:3 G4:4 A4:5/2 A4:5/2 A4:5 G4:4 F#4:3 E4:2 D4:1/4 D4:1 F#4:3 A4:5 F#4:3 G4:4 E4:2 D4:1/2'},
+ {id:'l11',t:'11. Si bémol',ts:4,bpm:66,tip:'♭ (bémol) = la touche juste à gauche. Pouce sur fa.',n:'F4:1 G4:2 A4:3 Bb4:4 C5:5/2 C5:5/2 C5:5 Bb4:4 A4:3 G4:2 F4:1/4 F4:1 A4:3 G4:2 Bb4:4 A4:3 G4:2 F4:1/2'},
+ {id:'l12',t:'12. Toutes les touches, blanches et noires',ts:4,bpm:60,tip:'Le pouce sur les blanches, le doigt 3 sur les noires, le 2 sur fa et do.',n:'C4:1 C#4:3 D4:1 D#4:3 E4:1 F4:2 F#4:3 G4:1 G#4:3 A4:1 A#4:3 B4:1 C5:2/4'}
+];
+/* Lecture : notes tirées au sort, sans nom ni touche allumée */
+const LECTURE=[
+ {id:'r1',t:'Lire 1 : do à sol',pool:'C4 D4 E4 F4 G4'},
+ {id:'r2',t:'Lire 2 : do à do',pool:'C4 D4 E4 F4 G4 A4 B4 C5'},
+ {id:'r3',t:'Lire 3 : sol à sol',pool:'G4 A4 B4 C5 D5 E5 F5 G5'},
+ {id:'r4',t:'Lire 4 : toute la portée',pool:'C4 D4 E4 F4 G4 A4 B4 C5 D5 E5 F5 G5 A5'},
+ {id:'r5',t:'Lire 5 : avec dièses et bémols',pool:'C4 D4 E4 F4 G4 A4 B4 C5 D5 E5 F5 G5 F#4 C#5 Bb4 Eb5 G#4'}
+];
+/* Mélodies propres au piano (avec touches noires) */
+const PIANO=[
+ {c:'classique',id:'elise',t:'Lettre à Élise (Beethoven), début',ts:1.5,pu:.5,bpm:60,n:'E5/.25 D#5/.25 E5/.25 D#5/.25 E5/.25 B4/.25 D5/.25 C5/.25 A4/.75 C4/.25 E4/.25 A4/.25 B4/.75 E4/.25 G#4/.25 B4/.25 C5/.75 E4/.25 E5/.25 D#5/.25 E5/.25 D#5/.25 E5/.25 B4/.25 D5/.25 C5/.25 A4/.75 C4/.25 E4/.25 A4/.25 B4/.75 E4/.25 C5/.25 B4/.25 A4/1'},
+ {c:'classique',id:'menuet',t:'Menuet en sol (Petzold)',ts:3,bpm:100,n:'D5 G4/.5 A4/.5 B4/.5 C5/.5 D5 G4 G4 E5 C5/.5 D5/.5 E5/.5 F#5/.5 G5 G4 G4 C5 D5/.5 C5/.5 B4/.5 A4/.5 B4 C5/.5 B4/.5 A4/.5 G4/.5 F#4 G4/.5 A4/.5 B4/.5 G4/.5 A4/3 D5 G4/.5 A4/.5 B4/.5 C5/.5 D5 G4 G4 E5 C5/.5 D5/.5 E5/.5 F#5/.5 G5 G4 G4 C5 D5/.5 C5/.5 B4/.5 A4/.5 B4 C5/.5 B4/.5 A4/.5 G4/.5 A4 B4/.5 A4/.5 G4/.5 F#4/.5 G4/3'},
+ {c:'classique',id:'gymno',t:'Gymnopédie n° 1 (Satie), thème',ts:3,bpm:72,n:'-/1 F#5 A5 G5 F#5 C#5 B4 C#5 D5 A4/3 F#4/3 -/1 F#5 A5 G5 F#5 C#5 B4 C#5 D5 A4/3 C#5/3 F#5/3 E4/3'},
+ {c:'classique',id:'nacht',t:'Petite musique de nuit (Mozart), début',ts:4,bpm:120,n:'G4 -/.5 D4/.5 G4 -/.5 D4/.5 G4/.5 D4/.5 G4/.5 B4/.5 D5 -/1 C5 -/.5 A4/.5 C5 -/.5 A4/.5 C5/.5 A4/.5 F#4/.5 A4/.5 D4 -/1'},
+ {c:'classique',id:'turque',t:'Marche turque (Mozart), début',ts:2,pu:1,bpm:80,n:'B4/.25 A4/.25 G#4/.25 A4/.25 C5/.5 -/.5 D5/.25 C5/.25 B4/.25 C5/.25 E5/.5 -/.5 F5/.25 E5/.25 D#5/.25 E5/.25 B5/.25 A5/.25 G#5/.25 A5/.25 B5/.25 A5/.25 G#5/.25 A5/.25 C6/1'},
+ {c:'classique',id:'cygnes',t:'Le Lac des cygnes (Tchaïkovski), thème',ts:4,bpm:84,n:'E5/2 A4/.5 B4/.5 C5/.5 D5/.5 E5/1.5 C5/.5 E5/1.5 C5/.5 E5/1.5 A4/.5 C5/.5 A4/.5 F4/.5 C5/.5 A4/4'},
+ {c:'classique',id:'montagne',t:'Dans l’antre du roi de la montagne (Grieg)',ts:4,bpm:110,n:'A4/.5 B4/.5 C5/.5 D5/.5 E5/.5 C5/.5 E5 D#5/.5 B4/.5 D#5 D5/.5 Bb4/.5 D5 A4/.5 B4/.5 C5/.5 D5/.5 E5/.5 C5/.5 E5/.5 A5/.5 G5/.5 E5/.5 C5/.5 E5/.5 G5/2'},
+ {c:'classique',id:'danube',t:'Le Beau Danube bleu (Strauss), thème',ts:3,pu:1,bpm:130,n:'C4 C4 E4 G4 G4/2 G5 G5/2 E5 E5/2 C4 C4 E4 G4 G4/2 G5 G5/2 F5 F5/2 B3 B3 D4 A4 A4/2 A5 A5/2 F5 F5/2 B3 B3 D4 A4 A4/2 A5 A5/2 E5 E5/2'},
+ {c:'classique',id:'cinq',t:'Cinquième symphonie (Beethoven), début',ts:2,bpm:100,n:'-/.5 G4/.5 G4/.5 G4/.5 Eb4/2 -/.5 F4/.5 F4/.5 F4/.5 D4/2'},
+ {c:'classique',id:'mariee',t:'Chœur des fiancées (Wagner)',ts:4,bpm:76,n:'G4 C5/.75 C5/.25 C5/2 G4 D5/.75 B4/.25 C5/2 G4 C5/.75 F5/.25 F5 E5/.75 D5/.25 C5 B4/.75 C5/.25 D5/2'},
+ {c:'monde',id:'greens',t:'Greensleeves',ts:3,pu:1,bpm:108,n:'A4 C5/2 D5 E5/1.5 F5/.5 E5 D5/2 B4 G4/1.5 A4/.5 B4 C5/2 A4 A4/1.5 G#4/.5 A4 B4/2 G#4 E4/2 A4 C5/2 D5 E5/1.5 F5/.5 E5 D5/2 B4 G4/1.5 A4/.5 B4 C5/1.5 B4/.5 A4 G#4/1.5 F#4/.5 G#4 A4/3 A4/3 G5/3 G5/1.5 F#5/.5 E5 D5/2 B4 G4/1.5 A4/.5 B4 C5/2 A4 A4/1.5 G#4/.5 A4 B4/2 G#4 E4/3 G5/3 G5/1.5 F#5/.5 E5 D5/2 B4 G4/1.5 A4/.5 B4 C5/1.5 B4/.5 A4 G#4/1.5 F#4/.5 G#4 A4/3'},
+ {c:'monde',id:'korob',t:'Korobeïniki (air russe)',ts:4,bpm:130,n:'E5 B4/.5 C5/.5 D5 C5/.5 B4/.5 A4 A4/.5 C5/.5 E5 D5/.5 C5/.5 B4/1.5 C5/.5 D5 E5 C5 A4 A4/2 -/.5 D5 F5/.5 A5 G5/.5 F5/.5 E5/1.5 C5/.5 E5 D5/.5 C5/.5 B4 B4/.5 C5/.5 D5 E5 C5 A4 A4/2'},
+ {c:'monde',id:'entertainer',t:'The Entertainer (Joplin), début',bpm:70,n:'D4/.25 D#4/.25 E4/.25 C5/.5 E4/.25 C5/.5 E4/.25 C5/1.5 C5/.25 D5/.25 D#5/.25 E5/.25 C5/.25 D5/.25 E5/.5 B4/.25 D5/.5 C5/1.5'},
+ {c:'comptine',id:'anniv',t:'Joyeux anniversaire',ts:3,pu:1,bpm:100,n:'G4/.75 G4/.25 A4 G4 C5 B4/2 G4/.75 G4/.25 A4 G4 D5 C5/2 G4/.75 G4/.25 G5 E5 C5 B4 A4 F5/.75 F5/.25 E5 C5 D5 C5/2'},
+ {c:'noel',id:'gentlemen',t:'God Rest Ye Merry, Gentlemen',ts:4,pu:1,bpm:110,n:'E4 E4 B4 B4 A4 G4 F#4 E4 D4 E4 F#4 G4 A4 B4/3 E4 E4 B4 B4 A4 G4 F#4 E4 D4 E4 F#4 G4 A4 B4/3 B4 C5 A4 B4 C5 D5 E5 B4 A4 G4 E4 F#4 G4 A4/2 G4 A4 B4/2 C5 B4 B4 A4 G4 F#4 E4/2 G4/.5 F#4/.5 E4 A4/2 G4 A4 B4 C5 D5 E5 B4 A4 G4 F#4 E4/3'}
+];
+/* Mesure (ts) et levée (pu) des airs repris de l'appli kalimba */
+const MES={hotcross:[4],petitjean:[4],yankee:[4],susanna:[4,1],camptown:[4],lune:[4],jacques:[4],maman:[4],agneau:[4],londres:[4],joie:[4],canon:[4],largo:[4],vent:[4],deck:[4],wenceslas:[4],cancan:[4],nuit:[3],wish:[3,1],grace:[3,1],revoir:[4,1],sakura:[4],rame:[3]};
+
+const KAL=[
+ {c:'zen',id:'souffle',t:'Souffle lent',bpm:56,n:'E5/2 G5/2 A5/4 | G5/2 E5/2 D5/4 | C5/2 D5/2 E5/2 G5/2 | E5/6 | A4/2 C5/2 D5/4 | E5/2 D5/2 C5/4 | A4/2 G4/2 A4/2 C5/2 | C5/6'},
+ {c:'zen',id:'respi',t:'Respiration guidée (inspire en montant, expire en descendant)',bpm:60,n:'C4 E4 G4 C5/4 | C5 G4 E4 C4/4 | D4 G4 A4 D5/4 | D5 A4 G4 D4/4 | E4 G4 C5 E5/4 | E5 C5 G4 E4/4 | C4 E4 G4 C5/4 | E5/2 D5/2 C5/6'},
+ {c:'zen',id:'lac',t:'Lac immobile',bpm:52,key:57,n:'A4/2 C5 D5 E5/3 | G5/2 E5 D5 E5/3 | D5/2 C5 A4 C5/3 | D5/2 E5/4 | A5/2 G5 E5 D5/3 | E5/2 D5 C5 A4/3 | G4/2 A4 C5 D5/2 C5/2 | A4/6'},
+ {c:'zen',id:'pluie',t:'Gouttes de pluie',bpm:72,n:'E6/.5 C6/.5 A5 G5/2 E6/.5 C6/.5 A5 G5/2 | E5/.5 G5/.5 A5 C6/2 A5/.5 G5/.5 E5 D5/2 | C5/.5 D5/.5 E5 G5/2 A5/.5 G5/.5 E5 D5/2 | E5 D5 C5/4'},
+ {c:'zen',id:'soleil',t:'Lever de soleil',bpm:60,n:'C4/2 D4 E4/2 G4 | A4/2 G4 E4/3 | D4/2 E4 G4/2 A4 | C5/3 D5/3 | E5/2 D5 C5/2 A4 | G4/2 A4 C5/3 | D5/2 E5 G5/2 A5 | C6/6'},
+ {c:'zen',id:'bambou',t:'Bambou',bpm:58,key:62,n:'D5/2 E5 G5/3 A5/3 | G5 E5 D5/4 | C5/2 D5 E5/3 G5/3 | E5 D5 C5 D5/3 | A4/2 C5 D5/3 E5/3 | G5/2 E5 D5/3 C5 | D5/6'},
+ {c:'zen',id:'etoiles',t:'Berceuse des étoiles',bpm:66,n:'G4 E5/2 D5 C5/2 | A4 C5/2 G4/3 | G4 E5/2 G5 E5/2 | D5 C5/2 D5/3 | G4 E5/2 D5 C5/2 | A4 G4/2 E4/3 | G4 A4/2 C5 D5/2 | C5/6'},
+ {c:'zen',id:'echo',t:'Méditation en écho',bpm:60,n:'C5 E5 G5/2 | C4 E4 G4/2 | D5 E5 A5/2 | D4 E4 A4/2 | G5 E5 D5/2 | G4 E4 D4/2 | E5 D5 C5/4 | E4 D4 C4/6'},
+ {c:'zen',id:'cercles',t:'Cercles (arpèges)',bpm:66,n:'C4/.5 G4/.5 E5/.5 G4/.5 C4/.5 G4/.5 E5/.5 G4/.5 | A4/.5 E4/.5 C5/.5 E4/.5 A4/.5 E4/.5 C5/.5 E4/.5 | F4/.5 C5/.5 A4/.5 C5/.5 F4/.5 C5/.5 A4/.5 C5/.5 | G4/.5 D5/.5 B4/.5 D5/.5 G4/.5 D5/.5 B4/.5 D5/.5 | C4/.5 G4/.5 E5/.5 G4/.5 C5/4'},
+ {c:'zen',id:'vague',t:'Vagues',bpm:54,n:'C4/2 E4 G4 C5/2 E5/4 | D5/2 C5 A4/3 G4/2 | A4/2 C5 D5 E5/2 G5/4 | E5/2 D5 C5/3 A4/2 | G4/2 E4 D4 C4/6'},
+ {c:'zen',id:'brume',t:'Brume du matin',bpm:54,key:55,n:'G4/2 B4 D5/3 | E5/2 D5 B4/3 | A4/2 B4 D5/2 E5 | D5/6 | G5/2 E5 D5/3 | B4/2 A4 G4/3 | A4/2 B4 A4 G4/2 | G4/6'},
+ {c:'zen',id:'jardin',t:'Jardin zen',bpm:52,key:52,n:'E5/2 G5 A5/3 | B5/2 A5 G5/3 | E5/2 D5 B4/3 | D5/2 E5/4 | G4/2 A4 B4/3 | D5/2 B4 A4/3 | G4/2 E4 G4 A4/2 | E4/6'},
+ {c:'zen',id:'feu',t:'Feu de bois',bpm:56,key:53,n:'F4/2 A4 C5/3 | D5/2 C5 A4/3 | G4/2 A4 C5/2 D5 | C5/6 | F5/2 D5 C5/3 | A4/2 G4 F4/3 | G4/2 A4 G4 F4/2 | F4/6'},
+ {c:'zen',id:'nuages',t:'Nuages',bpm:50,key:50,n:'D5/3 F5/3 | G5/2 F5 D5/3 | C5/3 D5/3 | A4/6 | D5/2 F5 G5/3 | A5/2 G5 F5/3 | G5/2 F5 D5 C5/2 | D5/6'},
+ {c:'zen',id:'clapotis',t:'Clapotis',bpm:76,n:'C5/.5 E5/.5 G5/.5 E5/.5 D5 C5 | A4/.5 C5/.5 E5/.5 C5/.5 D5/2 | G4/.5 A4/.5 C5/.5 D5/.5 E5 G5 | E5/.5 D5/.5 C5/.5 A4/.5 C5/2 | C5/.5 E5/.5 G5/.5 A5/.5 G5 E5 | D5/.5 E5/.5 D5/.5 C5/.5 A4 G4 | A4/.5 C5/.5 D5/.5 E5/.5 D5 C5/3'},
+ {c:'zen',id:'sommeil',t:'Sommeil',bpm:48,key:57,n:'E5/3 D5/3 | C5/3 A4/3 | C5/2 D5 E5/3 | D5/6 | E5/3 G5/3 | E5/2 D5 C5/3 | D5/2 C5 A4/3 | A4/6'},
+ {c:'zen',id:'foret',t:'Forêt',bpm:60,key:55,n:'D5 E5 G5/2 E5 D5/2 | B4 D5 E5/2 D5/2 | G4 A4 B4/2 D5 B4/2 | A4/6 | D5 E5 G5/2 B5 A5/2 | G5 E5 D5/2 B4/2 | A4 B4 D5/2 B4 A4/2 | G4/6'},
+ {c:'zen',id:'maree',t:'Marée',bpm:50,n:'C4/2 G4/2 E5/4 | D5/2 A4/2 G4/4 | E4/2 A4/2 D5/4 | C5/2 G4/2 E4/4 | C4/2 G4/2 C5/2 E5/2 | G5/2 E5/2 D5/4 | C5/8'},
+ {c:'zen',id:'cloches',t:'Cloches lointaines',bpm:56,n:'C6/2 A5/2 E6/4 | D6/2 C6/2 A5/4 | G5/2 A5/2 C6/2 D6/2 | C6/6 | E5/2 G5/2 A5/4 | G5/2 E5/2 D5/4 | C5/2 D5/2 E5/2 G5/2 | C5/6'},
+ {c:'zen',id:'calme',t:'Retour au calme',bpm:52,n:'G5/2 E5/2 D5/2 C5/2 | A4/2 G4/2 E4/4 | D4/2 E4/2 G4/4 | C4/8 | E5/2 D5/2 C5/2 A4/2 | G4/2 E4/2 D4/4 | E4/2 D4/2 C4/8'},
+ {c:"ballade",id:"o_valse0",t:"Valse des lucioles",bpm:84,key:55,n:"G4 E4 G4 A4 G4 F4 E4/3 G4 A4/2 | G4 E4 G4 A4 G4 F4 E4 F4/2 G4/3 | C5 B4/2 C5/2 G4 F4/3 B4 A4/2 | G4 E4 G4 A4 G4 F4 E4 F4/2 G4/3"},
+ {c:"ballade",id:"o_valse1",t:"Valse du grenier",bpm:98,key:57,n:"A4/3 B4 A4/2 B4/3 C5 B4/2 | A4/3 B4 A4/2 G4 B4/2 B4 A4/2 | D5 C5/2 B4/1.5 A4/0.5 B4 C5 B4 A4 A4 B4/2 | A4/3 B4 A4/2 G4 B4/2 B4 A4/2"},
+ {c:"ballade",id:"o_valse2",t:"Valse lente au bord de l’eau",bpm:100,key:55,n:"G4/1.5 F4/0.5 E4 E4/3 F4/2 B4 G4 A4/2 | G4/1.5 F4/0.5 E4 E4/3 F4/3 G4/3 | C5 B4/2 C5/3 G4/3 A4/3 | G4/1.5 F4/0.5 E4 E4/3 F4/3 G4/3"},
+ {c:"ballade",id:"o_valse3",t:"Petite valse d’hiver",bpm:100,key:55,n:"G4/3 F4/2 G4 B4 A4 B4 G4 A4/2 | G4/3 F4/2 G4 B4/2 A4 G4/3 | C5 D5 E5 F5/2 F5 G5/2 B4 A4/3 | G4/3 F4/2 G4 B4/2 A4 G4/3"},
+ {c:"ballade",id:"o_valse4",t:"Valse des feuilles",bpm:86,key:60,n:"C5 D5/2 F5/1.5 E5/0.5 D5 B4/1.5 E5/0.5 D5 C5 D5/2 | C5 D5/2 F5/1.5 E5/0.5 D5 C5 D5/2 D5 C5/2 | F5/2 G5 F5/3 E5 C5/2 D5/3 | C5 D5/2 F5/1.5 E5/0.5 D5 C5 D5/2 D5 C5/2"},
+ {c:"ballade",id:"o_ballade0",t:"Chemin de traverse",bpm:70,key:60,n:"C5 D5 C5 D5 F5 D5 C5/2 D5/3 C5 C5 D5/3 | C5 D5 C5 D5 F5 D5 C5/2 B4/1.5 A4/0.5 D5/2 C5/4 | F5/3 C5 B4 A4 C5 D5 E5 F5 A5 B5 C5 D5/3 | C5 D5 C5 D5 F5 D5 C5/2 B4/1.5 A4/0.5 D5/2 C5/4"},
+ {c:"ballade",id:"o_ballade1",t:"Lettre jamais envoyée",bpm:74,key:55,n:"G4/1.5 E4/0.5 D4/2 E4 D4 D4 D4 D4 D4 B4/2 A4/4 | G4/1.5 E4/0.5 D4/2 E4 D4 D4 D4 E4/1.5 D4/0.5 A4/2 G4/4 | D5/2 E5/2 G5/2 A5/2 A5/3 G5 G4 A4/3 | G4/1.5 E4/0.5 D4/2 E4 D4 D4 D4 E4/1.5 D4/0.5 A4/2 G4/4"},
+ {c:"ballade",id:"o_ballade2",t:"Ballade du soir",bpm:76,key:57,n:"A4/1.5 G4/0.5 A4/2 B4 E5 F5/2 G5/2 F5/2 C5 B4/3 | A4/1.5 G4/0.5 A4/2 B4 E5 F5/2 F5/2 B4/2 A4/4 | D5 C5 D5/2 G5/2 G5/2 D5/1.5 C5/0.5 C5/2 B4/4 | A4/1.5 G4/0.5 A4/2 B4 E5 F5/2 F5/2 B4/2 A4/4"},
+ {c:"ballade",id:"o_ballade3",t:"Fenêtre ouverte",bpm:72,key:57,n:"A4/3 G4 C5 D5 E5 D5 C5 B4 A4 G4 C5 B4/3 | A4/3 G4 C5 D5 E5 D5 C5 D5 E5/2 G4 A4/3 | D5/3 E5 F5/1.5 E5/0.5 F5/2 E5/1.5 G5/0.5 F5/2 A4 B4/3 | A4/3 G4 C5 D5 E5 D5 C5 D5 E5/2 G4 A4/3"},
+ {c:"ballade",id:"o_ballade4",t:"Le vieux pont",bpm:72,key:57,n:"A4 C5 B4 C5 B4/3 A4 G4/1.5 F4/0.5 A4/2 B4/4 | A4 C5 B4 C5 B4/3 A4 E4 F4 B4/2 A4/4 | D5/3 C5 A4 B4 C5/2 F5/1.5 G5/0.5 A4/2 B4/4 | A4 C5 B4 C5 B4/3 A4 E4 F4 B4/2 A4/4"},
+ {c:"folk",id:"o_celtique0",t:"Lande au matin",bpm:96,key:50,n:"D5 A4/0.5 G4/1.5 E4 G4/0.5 F4/1.5 F4/1.5 F4 F4/0.5 D5 E5/2 | D5 A4/0.5 G4/1.5 E4 G4/0.5 F4/1.5 A4/1.5 B4 E5/0.5 D5/3 | G5/0.5 B5/0.5 C6/0.5 B5/0.5 G5/0.5 A5/0.5 G5 B5/0.5 C6/1.5 B5 C6/0.5 B5 F5/0.5 E5/3 | D5 A4/0.5 G4/1.5 E4 G4/0.5 F4/1.5 A4/1.5 B4 E5/0.5 D5/3"},
+ {c:"folk",id:"o_celtique1",t:"Danse des falaises",bpm:100,key:50,n:"D5 C5/0.5 A4 G4/0.5 G4/1.5 A4 B4/0.5 E5 D5/0.5 F5/1.5 E5/3 | D5 C5/0.5 A4 G4/0.5 G4/1.5 A4 B4/0.5 A4/1.5 C5 C5/0.5 D5/3 | G5 A5/0.5 B5/1.5 C6 C6/0.5 C6 C6/0.5 C6 C6/0.5 F5/1.5 E5/3 | D5 C5/0.5 A4 G4/0.5 G4/1.5 A4 B4/0.5 A4/1.5 C5 C5/0.5 D5/3"},
+ {c:"folk",id:"o_celtique2",t:"Le port de pêche",bpm:108,key:50,n:"D5/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 C5/0.5 B4/1.5 A4 F4/0.5 F4/0.5 G4/0.5 B4/0.5 A4/0.5 G4/0.5 F5/0.5 E5/3 | D5/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 C5/0.5 B4/1.5 A4 F4/0.5 E4/0.5 E4/0.5 G4/0.5 F4/0.5 F4/0.5 F4/0.5 C5 D5/2 | G5 C6/0.5 C6 C6/0.5 C6 C6/0.5 B5 A5/0.5 B5 F5/0.5 G5/1.5 D5 E5/2 | D5/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 C5/0.5 B4/1.5 A4 F4/0.5 E4/0.5 E4/0.5 G4/0.5 F4/0.5 F4/0.5 F4/0.5 C5 D5/2"},
+ {c:"folk",id:"o_celtique3",t:"Gigue des moutons",bpm:114,key:50,n:"D5/1.5 F5 E5/0.5 B4 C5/0.5 B4/1.5 E5/1.5 C5 B4/0.5 F5 E5/2 | D5/1.5 F5 E5/0.5 B4 C5/0.5 B4/1.5 A4/0.5 F4/0.5 B4/0.5 A4/0.5 B4/0.5 C5/0.5 D5/3 | G5 B5/0.5 C6/1.5 C6 C6/0.5 C6/1.5 C6/0.5 C6/0.5 C6/0.5 C6/0.5 C6/0.5 F5/0.5 E5/3 | D5/1.5 F5 E5/0.5 B4 C5/0.5 B4/1.5 A4/0.5 F4/0.5 B4/0.5 A4/0.5 B4/0.5 C5/0.5 D5/3"},
+ {c:"folk",id:"o_celtique4",t:"Brume sur la tourbière",bpm:110,key:50,n:"D5 F5/0.5 E5 D5/0.5 E5 F5/0.5 A5 B5/0.5 C6/1.5 C6 D5/0.5 E5/3 | D5 F5/0.5 E5 D5/0.5 E5 F5/0.5 A5 B5/0.5 A5/1.5 G5 F5/0.5 E5 D5/2 | G5/1.5 A5 B5/0.5 C6 C6/0.5 B5/1.5 C6/0.5 C6/0.5 B5/0.5 A5/0.5 G5/0.5 A5/0.5 D5 E5/2 | D5 F5/0.5 E5 D5/0.5 E5 F5/0.5 A5 B5/0.5 A5/1.5 G5 F5/0.5 E5 D5/2"},
+ {c:"zen",id:"o_asie0",t:"Lanterne de papier",bpm:62,key:52,n:"E5/4 G5 B5/0.5 A5/0.5 D6/2 D6/2 D6/2 D5 B4/3 | E5/4 G5 B5/0.5 A5/0.5 D6/2 G5/4 G5 E5/3 | B5 B5/0.5 B5/0.5 B5/2 D6/2 D6/2 A4/4 B4/4 | E5/4 G5 B5/0.5 A5/0.5 D6/2 G5/4 G5 E5/3"},
+ {c:"zen",id:"o_asie1",t:"Pavillon de thé",bpm:52,key:50,n:"D5/3 G5 F5/2 D5/2 C5 A4 G4/2 C5 A4/3 | D5/3 G5 F5/2 D5/2 C5/4 D5/4 | A5 G5/0.5 A5/0.5 G5/2 F5/4 G5 F5 D5/2 G4 A4/3 | D5/3 G5 F5/2 D5/2 C5/4 D5/4"},
+ {c:"zen",id:"o_asie2",t:"Montagne lointaine",bpm:64,key:60,n:"C5 A4 C5/2 A4/4 E5/2 G5/2 E5 D5/3 | C5 A4 C5/2 A4/4 C5/2 A4/2 C5/4 | G5/2 D6/2 D6/3 D6 G5 D6/0.5 C6/0.5 C5/2 D5/4 | C5 A4 C5/2 A4/4 C5/2 A4/2 C5/4"},
+ {c:"zen",id:"o_asie3",t:"Pétales sur l’étang",bpm:56,key:50,n:"D5/3 F5 A5 G5 A5/2 F5 G5/0.5 A5/0.5 G5/2 C5 A4/3 | D5/3 F5 A5 G5 A5/2 C6/3 D6 F5 D5/3 | A5/4 A5 F5 G5/2 F5 A5/0.5 A5/0.5 C5/2 A4/4 | D5/3 F5 A5 G5 A5/2 C6/3 D6 F5 D5/3"},
+ {c:"zen",id:"o_asie4",t:"Pluie sur le bambou",bpm:54,key:60,n:"C5/4 E4/3 E4 E4/3 G4 C5 D5/3 | C5/4 E4/3 E4 E4 E4 G4/2 A4 C5/3 | G5/2 C5/2 D5 E5/0.5 A5/0.5 G5/2 C6 D6/0.5 D6/0.5 C6/2 C5 D5/3 | C5/4 E4/3 E4 E4 E4 G4/2 A4 C5/3"},
+ {c:"blues",id:"o_blues0",t:"Blues du dimanche",bpm:82,key:52,n:"E4 D4 E4 A4 G4/1.5 A4/0.5 B4 A4 E5 B4 D5 E5 D5 B4/3 | E4 D4 E4 A4 G4/1.5 A4/0.5 B4 A4 B4/1.5 A4/0.5 G4 G4 E4/4 | B4/1.5 D5/0.5 G4 E4 D4/1.5 D4/0.5 G4/2 A4/0.5 G4/0.5 E4 D4/2 A4 B4/3 | E4 D4 E4 A4 G4/1.5 A4/0.5 B4 A4 B4/1.5 A4/0.5 G4 G4 E4/4"},
+ {c:"blues",id:"o_blues1",t:"Café tranquille",bpm:72,key:57,n:"A4/0.5 G4/0.5 C5 D5/2 C5/0.5 D5/0.5 E5 E5/2 D5/1.5 G4/0.5 D4 C4 G4 E4/3 | A4/0.5 G4/0.5 C5 D5/2 C5/0.5 D5/0.5 E5 E5/2 G5 E5 D5 E5 C5 A4/3 | E5/0.5 D5/0.5 C5 A4/2 G4/1.5 D5/0.5 A4 G4 A4/1.5 G4/0.5 D4/2 E4/4 | A4/0.5 G4/0.5 C5 D5/2 C5/0.5 D5/0.5 E5 E5/2 G5 E5 D5 E5 C5 A4/3"},
+ {c:"blues",id:"o_blues2",t:"Balade au crépuscule",bpm:72,key:50,n:"D4/1.5 C4/0.5 C4/2 C4/0.5 D4/0.5 C4 D4/2 F4/0.5 D4/0.5 C4 C4/2 C5 A4/3 | D4/1.5 C4/0.5 C4/2 C4/0.5 D4/0.5 C4 D4/2 F4 C4 C4 C4 C4 D4/3 | A4/1.5 C5/0.5 A4/2 C5/0.5 A4/0.5 D5 F5/2 A5/0.5 A5/0.5 A5 C5/2 A4/4 | D4/1.5 C4/0.5 C4/2 C4/0.5 D4/0.5 C4 D4/2 F4 C4 C4 C4 C4 D4/3"},
+ {c:"blues",id:"o_blues3",t:"Petit blues de pluie",bpm:70,key:57,n:"A4/1.5 G4/0.5 A4 G4 A4/1.5 D4/0.5 A4/2 G4 A4 E4 A4 D4 E4/3 | A4/1.5 G4/0.5 A4 G4 A4/1.5 D4/0.5 A4/2 C5/0.5 D5/0.5 C5 A4/2 G4 A4/3 | E5/1.5 E5/0.5 G5/2 E5/1.5 G5/0.5 C5 D5 C5/0.5 A4/0.5 C5 G4/2 E4/4 | A4/1.5 G4/0.5 A4 G4 A4/1.5 D4/0.5 A4/2 C5/0.5 D5/0.5 C5 A4/2 G4 A4/3"},
+ {c:"blues",id:"o_blues4",t:"Route du soir",bpm:72,key:50,n:"D4/0.5 F4/0.5 D4 F4/2 A4/1.5 G4/0.5 A4 C5 D5/0.5 C5/0.5 A4 C5/2 A4/4 | D4/0.5 F4/0.5 D4 F4/2 A4/1.5 G4/0.5 A4 C5 F4 G4 F4 F4 D4/4 | A4 C5 D5 C5 A4/0.5 C5/0.5 D5 F5/2 A4/1.5 C5/0.5 G4/2 A4/4 | D4/0.5 F4/0.5 D4 F4/2 A4/1.5 G4/0.5 A4 C5 F4 G4 F4 F4 D4/4"},
+ {c:"berceuse",id:"o_berceuse0",t:"Doudou endormi",bpm:62,key:60,n:"C5 B4/0.5 C5/1.5 B4/3 A4 G4/0.5 A4/1.5 C5 D5/2 | C5 B4/0.5 C5/1.5 B4/3 B4/3 C5/3 | F5/1.5 G5/1.5 G5 G5/0.5 G5 G5/0.5 F5/1.5 C5/1.5 D5/3 | C5 B4/0.5 C5/1.5 B4/3 B4/3 C5/3"},
+ {c:"berceuse",id:"o_berceuse1",t:"Lune de miel",bpm:66,key:55,n:"G4/3 E4 D4/0.5 D4 G4/0.5 G4/3 A4/3 | G4/3 E4 D4/0.5 D4 G4/0.5 E4/3 A4 G4/2 | D5 E5/0.5 D5/1.5 E5/1.5 G5/1.5 G5/1.5 B4/1.5 A4/3 | G4/3 E4 D4/0.5 D4 G4/0.5 E4/3 A4 G4/2"},
+ {c:"berceuse",id:"o_berceuse2",t:"Berceuse du chat",bpm:58,key:60,n:"C5/3 D5/3 C5 A4/0.5 C5 C5/0.5 D5/3 | C5/3 D5/3 C5 A4/0.5 D5/1.5 D5 C5/2 | G5/1.5 G5/1.5 G5/1.5 G5/1.5 C5/3 D5/3 | C5/3 D5/3 C5 A4/0.5 D5/1.5 D5 C5/2"},
+ {c:"berceuse",id:"o_berceuse3",t:"Petit nuage",bpm:64,key:55,n:"G4/1.5 A4/1.5 G4 A4/0.5 B4/1.5 D5 G5/0.5 G5/1.5 G4 A4/2 | G4/1.5 A4/1.5 G4 A4/0.5 B4/1.5 E4/3 G4/3 | D5/1.5 G5/1.5 G5/1.5 E5/1.5 D5/1.5 B4/1.5 A4/3 | G4/1.5 A4/1.5 G4 A4/0.5 B4/1.5 E4/3 G4/3"},
+ {c:"berceuse",id:"o_berceuse4",t:"Bonne nuit les étoiles",bpm:58,key:60,n:"C5/3 D5 E5/0.5 D5 C5/0.5 D5 E5/0.5 G5 E5/0.5 D5/3 | C5/3 D5 E5/0.5 D5 C5/0.5 A4/3 C5/3 | G5/1.5 G5/1.5 G5/1.5 G5/1.5 G5 E5/0.5 G5 E5/0.5 D5/3 | C5/3 D5 E5/0.5 D5 C5/0.5 A4/3 C5/3"},
+ {c:"rythme",id:"o_marche0",t:"Parade des jouets",bpm:100,key:55,n:"G4/1.5 F4/0.5 E4 D4 C4/1.5 D4/0.5 C4 C4 D4/0.5 G4/0.5 C5 G4/2 A4/4 | G4/1.5 F4/0.5 E4 D4 C4/1.5 D4/0.5 C4 C4 C4 D4 G4 A4 A4 G4/3 | C5 D5 E5/2 D5 F5 E5/2 D5 E5 F5 F5 B4 A4/3 | G4/1.5 F4/0.5 E4 D4 C4/1.5 D4/0.5 C4 C4 C4 D4 G4 A4 A4 G4/3"},
+ {c:"rythme",id:"o_marche1",t:"Marche du jardinier",bpm:116,key:53,n:"F4 G4 D4/2 C4/0.5 C4/0.5 C4 C4/2 C4 C4 C4 A4 G4/4 | F4 G4 D4/2 C4/0.5 C4/0.5 C4 C4/2 C4/1.5 F4/0.5 G4 F4 G4 F4/3 | C5/1.5 F5/0.5 G5 F5 G5/1.5 A5/0.5 A5 A5 A5 A5 A5 F4 G4/4 | F4 G4 D4/2 C4/0.5 C4/0.5 C4 C4/2 C4/1.5 F4/0.5 G4 F4 G4 F4/3"},
+ {c:"rythme",id:"o_marche2",t:"Fanfare de poche",bpm:110,key:53,n:"F4 C4 C4 D4 F4/1.5 D4/0.5 F4 A4 G4 C5 F4/2 G4/4 | F4 C4 C4 D4 F4/1.5 D4/0.5 F4 A4 G4/1.5 A4/0.5 C5 G4 F4/4 | C5 D5 G5 G5 F5 G5 G5/2 G5 A5 A5 A4 G4/4 | F4 C4 C4 D4 F4/1.5 D4/0.5 F4 A4 G4/1.5 A4/0.5 C5 G4 F4/4"},
+ {c:"rythme",id:"o_marche3",t:"Pique-nique",bpm:100,key:53,n:"F4 D4 F4/2 A4/1.5 C5/0.5 A4 G4 A4/1.5 D4/0.5 C4 A4 G4/4 | F4 D4 F4/2 A4/1.5 C5/0.5 A4 G4 A4 F5 D5 F5 G4 F4/3 | C5 D5 G4 F4 C5 G5 G5/2 G5/1.5 G5/0.5 G5 F5 A4 G4/3 | F4 D4 F4/2 A4/1.5 C5/0.5 A4 G4 A4 F5 D5 F5 G4 F4/3"},
+ {c:"rythme",id:"o_marche4",t:"Marche des escargots",bpm:116,key:60,n:"C5 B4 C5 G4 A4/1.5 D5/0.5 E5 D5 E5 D5 C5/2 E5 D5/3 | C5 B4 C5 G4 A4/1.5 D5/0.5 E5 D5 E5/1.5 G5/0.5 F5 B4 C5/4 | F5/1.5 G5/0.5 B5 A5 B5/0.5 F5/0.5 G5 A5/2 B5/1.5 F5/0.5 G5 E5 D5/4 | C5 B4 C5 G4 A4/1.5 D5/0.5 E5 D5 E5/1.5 G5/0.5 F5 B4 C5/4"},
+ {c:"rythme",id:"o_baroque0",t:"Menuet du château",bpm:106,key:57,n:"A4/0.5 G4/0.5 B4/0.5 C5/0.5 B4 A4/0.5 G4/0.5 F4 E4 G4 F4 C5 B4/3 | A4/0.5 G4/0.5 B4/0.5 C5/0.5 B4 A4/0.5 G4/0.5 F4 E4 G4 B4 G4 A4/3 | D5 C5/0.5 B4/0.5 A4 B4/0.5 F4/0.5 D4/0.5 D4/0.5 E4 A4/0.5 C5/0.5 D5 E5 A4 B4/2 | A4/0.5 G4/0.5 B4/0.5 C5/0.5 B4 A4/0.5 G4/0.5 F4 E4 G4 B4 G4 A4/3"},
+ {c:"rythme",id:"o_baroque1",t:"Petite gavotte",bpm:92,key:50,n:"D5/2 C5 B4/2 C5 G4 G4/0.5 A4/0.5 G4 D5 E5/2 | D5/2 C5 B4/2 C5 B4/2 A4 E5 D5/2 | G5/0.5 B5/0.5 C6/0.5 C6/0.5 C6 C6/0.5 B5/0.5 C6 B5 C6 C6/0.5 C6/0.5 F5 E5/3 | D5/2 C5 B4/2 C5 B4/2 A4 E5 D5/2"},
+ {c:"rythme",id:"o_baroque2",t:"Air de cour",bpm:98,key:57,n:"A4/0.5 B4/0.5 C5 D5 B4/0.5 C5/0.5 B4/0.5 E5/0.5 D5 C5/0.5 D5/0.5 C5 D5 C5 B4/2 | A4/0.5 B4/0.5 C5 D5 B4/0.5 C5/0.5 B4/0.5 E5/0.5 D5 E5 B4 B4 A4/3 | D5/0.5 E5/0.5 F5 G5 B5 C6/0.5 C6/0.5 C6 C6/2 C5 B4/3 | A4/0.5 B4/0.5 C5 D5 B4/0.5 C5/0.5 B4/0.5 E5/0.5 D5 E5 B4 B4 A4/3"},
+ {c:"rythme",id:"o_baroque3",t:"Rigaudon",bpm:92,key:60,n:"C5 B4 A4 D5/0.5 F5/0.5 G5/0.5 A5/0.5 B5 B5 B5/0.5 F5/0.5 E5 D5/3 | C5 B4 A4 D5/0.5 F5/0.5 G5/0.5 A5/0.5 B5 A5 A5/0.5 A5/0.5 G5 B4 C5/2 | F5 G5 B5 G5 A5 B5 A5/2 B5 C5 D5/2 | C5 B4 A4 D5/0.5 F5/0.5 G5/0.5 A5/0.5 B5 A5 A5/0.5 A5/0.5 G5 B4 C5/2"},
+ {c:"rythme",id:"o_baroque4",t:"Bourrée du salon",bpm:94,key:60,n:"C5 G4/0.5 F4/0.5 F4 F4/0.5 B4/0.5 C5 D5 G5/0.5 F5/0.5 G5/0.5 B5/0.5 C5 D5/3 | C5 G4/0.5 F4/0.5 F4 F4/0.5 B4/0.5 C5 D5 C5 G4/0.5 A4/0.5 B4 C5/3 | F5/2 E5 F5 E5 F5 G5/2 A5 C5 D5/2 | C5 G4/0.5 F4/0.5 F4 F4/0.5 B4/0.5 C5 D5 C5 G4/0.5 A4/0.5 B4 C5/3"},
+ {c:"voyage",id:"o_orient0",t:"Caravane",bpm:80,key:52,n:"E4/4 F4 E4 D4/2 D4/2 E4 D4 A4 B4/3 | E4/4 F4 E4 D4/2 D4/2 E4 F4 E4/4 | A4 E4 A4/2 B4 A4 B4/2 E5/4 A4 B4/3 | E4/4 F4 E4 D4/2 D4/2 E4 F4 E4/4"},
+ {c:"voyage",id:"o_orient1",t:"Oasis",bpm:78,key:50,n:"D5 C5 E5/2 D5/4 C5/4 D5 E5/3 | D5 C5 E5/2 D5/4 F5/0.5 A5/0.5 B5 B5/2 C5 D5/3 | G5/4 A5/4 B5/4 D5 E5/3 | D5 C5 E5/2 D5/4 F5/0.5 A5/0.5 B5 B5/2 C5 D5/3"},
+ {c:"voyage",id:"o_orient2",t:"Marché aux épices",bpm:76,key:52,n:"E4 D4 E4/2 F4/4 D4/2 D4 F4 C5 B4/3 | E4 D4 E4/2 F4/4 G4/2 A4 B4 F4 E4/3 | A4/4 F4/4 A4 B4 E5/2 A4 B4/3 | E4 D4 E4/2 F4/4 G4/2 A4 B4 F4 E4/3"},
+ {c:"voyage",id:"o_orient3",t:"Dunes au couchant",bpm:72,key:50,n:"D5/4 F5 E5 B4/2 A4 G4 A4/2 F5 E5/3 | D5/4 F5 E5 B4/2 F4 G4 F4/2 C5 D5/3 | G5/4 E5/2 B4 G4 C5/0.5 D5/0.5 C5 D5/2 E5/4 | D5/4 F5 E5 B4/2 F4 G4 F4/2 C5 D5/3"},
+ {c:"voyage",id:"o_orient4",t:"Palais de sable",bpm:76,key:50,n:"D5/2 E5 F5 G5/4 F5/4 E5/4 | D5/2 E5 F5 G5/4 A5/2 B5 E5 D5/4 | G5/2 A5 G5 A5/0.5 C6/0.5 C6 C6/2 B5 A5 F5/2 E5/4 | D5/2 E5 F5 G5/4 A5/2 B5 E5 D5/4"},
+ {c:"zen",id:"o_meditation0",t:"Racines",bpm:52,key:57,n:"A4/2 C5 E4 D4/2 C4/2 C4/2 C4 C4 G4 E4/3 | A4/2 C5 E4 D4/2 C4/2 D4/2 C4 E4 C5 A4/3 | E5/2 E5 E5 E5/2 A5/2 G4/4 E4/4 | A4/2 C5 E4 D4/2 C4/2 D4/2 C4 E4 C5 A4/3"},
+ {c:"zen",id:"o_meditation1",t:"Souffle de la terre",bpm:56,key:50,n:"D5/2 F5/2 D5/2 C5 F5 G5/4 C5 A4/3 | D5/2 F5/2 D5/2 C5 F5 C5/4 D5/4 | A5/4 A5/2 A5/2 A5/2 A5 C5 A4/4 | D5/2 F5/2 D5/2 C5 F5 C5/4 D5/4"},
+ {c:"zen",id:"o_meditation2",t:"Pleine conscience",bpm:50,key:60,n:"C5/4 A4/2 E5 C5 G5/4 C5 D5/3 | C5/4 A4/2 E5 C5 A4/3 A4 C5/4 | G5/2 C6/2 D6/2 D6/2 D6/2 C6 D6 C5 D5/3 | C5/4 A4/2 E5 C5 A4/3 A4 C5/4"},
+ {c:"zen",id:"o_meditation3",t:"Ciel ouvert",bpm:46,key:57,n:"A4/2 E4/2 D4/2 C4 C4 G4/4 E4/4 | A4/2 E4/2 D4/2 C4 C4 D4/2 E4/2 G4 A4/3 | E5/3 E5 A4/3 G4 A4/3 C5 G4 E4/3 | A4/2 E4/2 D4/2 C4 C4 D4/2 E4/2 G4 A4/3"},
+ {c:"zen",id:"o_meditation4",t:"Silence intérieur",bpm:48,key:60,n:"C5/2 A4/2 C5/2 A4 C5 E5/4 D5/4 | C5/2 A4/2 C5/2 A4 C5 D5/2 G4/2 A4 C5/3 | G5/4 A5/2 C6 A5 C6/2 D6 E5 D5/4 | C5/2 A4/2 C5/2 A4 C5 D5/2 G4/2 A4 C5/3"},
+ {c:'comptine',id:'hotcross',t:"Hot Cross Buns",bpm:110,n:'E5 D5 C5/2 E5 D5 C5/2 C5/.5 C5/.5 C5/.5 C5/.5 D5/.5 D5/.5 D5/.5 D5/.5 E5 D5 C5/2'},
+ {c:'comptine',id:'petitjean',t:"Hänschen klein (Petit Jean)",bpm:110,n:'G5 E5 E5/2 F5 D5 D5/2 C5 D5 E5 F5 G5 G5 G5/2 | G5 E5 E5/2 F5 D5 D5/2 C5 E5 G5 G5 C5/4 | D5 D5 D5 D5 D5 E5 F5/2 E5 E5 E5 E5 E5 F5 G5/2 | G5 E5 E5/2 F5 D5 D5/2 C5 E5 G5 G5 C5/4'},
+ {c:'comptine',id:'oldman',t:"This Old Man",bpm:112,n:'G5 E5 G5/2 G5 E5 G5/2 | A5 G5 F5 E5 D5 E5 F5/2 | E5 F5 G5 C5 C5 C5/.5 C5/.5 C5 D5 E5 F5 G5/2 | G5 D5 D5 F5 E5 D5 C5/4'},
+ {c:'comptine',id:'yankee',t:"Yankee Doodle",bpm:120,n:'C5 C5 D5 E5 C5 E5 D5 G4 | C5 C5 D5 E5 C5/2 B4/2 | C5 C5 D5 E5 F5 E5 D5 C5 | B4 G4 A4 B4 C5/2 C5/2'},
+ {c:'monde',id:'saints',t:"When the Saints Go Marching In",bpm:110,n:'C5 E5 F5 G5/4 | C5 E5 F5 G5/4 | C5 E5 F5 G5/2 E5/2 C5/2 E5/2 D5/4 | E5 E5 D5 C5/3 C5 E5 G5/2 G5 F5/3 | E5 F5 G5/2 E5/2 C5/2 D5/2 C5/4'},
+ {c:'monde',id:'susanna',t:"Oh! Susanna (Foster)",bpm:110,n:'C5/.5 D5/.5 E5 G5 G5/1.5 A5/.5 G5 E5 C5/1.5 D5/.5 E5 E5 D5 C5 D5/3 | C5/.5 D5/.5 E5 G5 G5/1.5 A5/.5 G5 E5 C5/1.5 D5/.5 E5 E5 D5 D5 C5/3'},
+ {c:'monde',id:'clementine',t:"Clementine",bpm:96,n:'C5/1.5 C5/.5 C5 G4 E5/1.5 E5/.5 E5 C5 | C5/1.5 E5/.5 G5/1.5 G5/.5 F5 E5 D5/3 | D5/1.5 E5/.5 F5/1.5 F5/.5 E5 D5 E5/1.5 C5/.5 C5 E5 | D5/1.5 G4/.5 B4 D5 C5/3'},
+ {c:'monde',id:'camptown',t:"Camptown Races (Foster)",bpm:120,n:'G5/.5 G5/.5 E5/.5 G5/.5 A5/.5 G5/.5 E5 E5/.5 D5/1.5 E5/.5 D5/1.5 | G5/.5 G5/.5 E5/.5 G5/.5 A5/.5 G5/.5 E5 D5/.5 D5/.5 E5/.5 D5/.5 C5/2'},
+ {c:'monde',id:'michael',t:"Michael, Row the Boat Ashore",bpm:96,n:'C5 E5 G5/2 E5 G5 A5 G5/2 | E5 G5 A5/2 G5/4 | E5 G5 G5/2 E5 F5 E5 D5/2 | C5 D5 E5 D5 C5/4'},
+ {c:'noel',id:'deck',t:"Deck the Halls",bpm:110,n:'G5/1.5 F5/.5 E5 D5 C5 D5 E5 C5 D5/.5 E5/.5 F5/.5 D5/.5 E5/1.5 D5/.5 C5 B4 C5/2 | G5/1.5 F5/.5 E5 D5 C5 D5 E5 C5 D5/.5 E5/.5 F5/.5 D5/.5 E5/1.5 D5/.5 C5 B4 C5/2 | D5/1.5 E5/.5 F5 D5 E5/1.5 F5/.5 G5 D5 E5/.5 F5/.5 G5 A5/.5 B5/.5 C6 B5 A5 G5/2 | G5/1.5 F5/.5 E5 D5 C5 D5 E5 C5 A5/.5 A5/.5 A5/.5 A5/.5 G5/1.5 F5/.5 E5 D5 C5/2'},
+ {c:'noel',id:'wenceslas',t:"Good King Wenceslas",bpm:100,n:'C5 C5 C5 D5 C5 C5 G4/2 A4 G4 A4 B4 C5/2 C5/2 | C5 C5 C5 D5 C5 C5 G4/2 A4 G4 A4 B4 C5/2 C5/2 | G5 F5 E5 D5 E5 D5 C5/2 A4 G4 A4 B4 C5/2 C5/2 | G4 G4 A4 B4 C5 C5 D5/2 G5 F5 E5 D5 C5/2 F5/2 C5/4'},
+ {c:'classique',id:'cancan',t:"French Cancan (Offenbach)",bpm:132,n:'C5/2 D5/.5 F5/.5 E5/.5 D5/.5 G5 G5 G5/.5 A5/.5 E5/.5 F5/.5 D5 D5 D5/.5 F5/.5 E5/.5 D5/.5 C5/.5 C6/.5 B5/.5 A5/.5 G5/.5 F5/.5 E5/.5 D5/.5 | C5/2 D5/.5 F5/.5 E5/.5 D5/.5 G5 G5 G5/.5 A5/.5 E5/.5 F5/.5 D5 D5 D5/.5 F5/.5 E5/.5 D5/.5 C5/.5 G5/.5 D5/.5 E5/.5 C5/2'},
+ {c:'comptine',id:'lune',t:'Au clair de la lune',bpm:100,n:'C5 C5 C5 D5 E5/2 D5/2 C5 E5 D5 D5 C5/4 | C5 C5 C5 D5 E5/2 D5/2 C5 E5 D5 D5 C5/4 | D5 D5 D5 D5 A4/2 A4/2 D5 C5 B4 A4 G4/4 | C5 C5 C5 D5 E5/2 D5/2 C5 E5 D5 D5 C5/4'},
+ {c:'comptine',id:'jacques',t:'Frère Jacques',bpm:110,n:'C5 D5 E5 C5 C5 D5 E5 C5 | E5 F5 G5/2 E5 F5 G5/2 | G5/.5 A5/.5 G5/.5 F5/.5 E5 C5 G5/.5 A5/.5 G5/.5 F5/.5 E5 C5 | C5 G4 C5/2 C5 G4 C5/2'},
+ {c:'comptine',id:'maman',t:'Ah ! vous dirai-je, maman',bpm:100,n:'C4 C4 G4 G4 A4 A4 G4/2 F4 F4 E4 E4 D4 D4 C4/2 | G4 G4 F4 F4 E4 E4 D4/2 G4 G4 F4 F4 E4 E4 D4/2 | C4 C4 G4 G4 A4 A4 G4/2 F4 F4 E4 E4 D4 D4 C4/2'},
+ {c:'comptine',id:'agneau',t:'Marie avait un petit agneau',bpm:110,n:'E5 D5 C5 D5 E5 E5 E5/2 D5 D5 D5/2 E5 G5 G5/2 | E5 D5 C5 D5 E5 E5 E5 E5 D5 D5 E5 D5 C5/4'},
+ {c:'comptine',id:'londres',t:'Le pont de Londres',bpm:110,n:'G4/1.5 A4/.5 G4 F4 E4 F4 G4/2 D4 E4 F4/2 E4 F4 G4/2 | G4/1.5 A4/.5 G4 F4 E4 F4 G4/2 D4/2 G4/2 E4 C4/3'},
+ {c:'comptine',id:'rame',t:'Rame, rame, rameurs (Row your boat)',bpm:100,n:'C5/1.5 C5/1.5 C5 D5/.5 E5/1.5 E5 D5/.5 E5 F5/.5 G5/3 | C6/.5 C6/.5 C6/.5 G5/.5 G5/.5 G5/.5 E5/.5 E5/.5 E5/.5 C5/.5 C5/.5 C5/.5 G5 F5/.5 E5 D5/.5 C5/3'},
+ {c:'comptine',id:'ferme',t:'Dans la ferme de Mathurin (Old MacDonald)',bpm:120,n:'C5 C5 C5 G4 A4 A4 G4/2 E5 E5 D5 D5 C5/3 G4 | C5 C5 C5 G4 A4 A4 G4/2 E5 E5 D5 D5 C5/3 G4/.5 G4/.5 | C5 C5 C5 G4/.5 G4/.5 C5 C5/2 | C5/.5 C5/.5 C5 C5/.5 C5/.5 C5 C5 C5 C5 C5 | C5 C5 C5 G4 A4 A4 G4/2 E5 E5 D5 D5 C5/4'},
+ {c:'classique',id:'joie',t:'Hymne à la joie (Beethoven)',bpm:110,n:'E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 E5/1.5 D5/.5 D5/2 | E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5/1.5 C5/.5 C5/2 | D5 D5 E5 C5 D5 E5/.5 F5/.5 E5 C5 D5 E5/.5 F5/.5 E5 D5 C5 D5 G4/2 | E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5/1.5 C5/.5 C5/2'},
+ {c:'classique',id:'canon',t:'Canon (Pachelbel), thème',bpm:70,n:'E5/2 D5/2 C5/2 B4/2 A4/2 G4/2 A4/2 B4/2 | C5 E5 G5 F5 E5 C5 E5 D5 C5 A4 C5 G4 F4 A4 G4 F4 | E5/2 D5/2 C5/2 B4/2 A4/2 G4/2 A4/2 B4/2 C5/4'},
+ {c:'classique',id:'brahms',t:'Berceuse (Brahms)',bpm:84,n:'E4/.5 E4/.5 G4/2 E4/.5 E4/.5 G4/2 E4/.5 G4/.5 C5 B4/1.5 A4/.5 A4 G4 | D4/.5 E4/.5 F4 D4 D4/.5 E4/.5 F4/2 D4/.5 F4/.5 B4/.5 A4/.5 G4 B4 C5/2 | C4/.5 C4/.5 C5/2 A4/.5 F4/.5 G4/2 E4/.5 C4/.5 F4 G4 A4 G4/2 | C4/.5 C4/.5 C5/2 A4/.5 F4/.5 G4/2 E4/.5 C4/.5 F4 E4/.5 D4/.5 C4/3'},
+ {c:'classique',id:'matin',t:'Au matin (Grieg)',bpm:66,n:'G4/1.5 E4/.5 D4/.5 C4/.5 D4/.5 E4/.5 | G4/.5 E4/.5 D4/.5 C4/.5 D4/.5 E4/.5 D4/.5 E4/.5 | G4 E4/.5 G4 A4/.5 E4 A4/.5 G4/.5 E4/.5 D4/.5 C4/3'},
+ {c:'classique',id:'menuet',t:'Menuet (Petzold)',bpm:100,n:'G5 C5/.5 D5/.5 E5/.5 F5/.5 G5 C5 C5 | A5 F5/.5 G5/.5 A5/.5 B5/.5 C6 C5 C5 | F5 G5/.5 F5/.5 E5/.5 D5/.5 E5 F5/.5 E5/.5 D5/.5 C5/.5 | D5 E5/.5 D5/.5 C5/.5 B4/.5 C5/3'},
+ {c:'classique',id:'largo',t:'Largo, Nouveau Monde (Dvořák)',bpm:56,n:'E5/1.5 G5/.5 G5/2 E5/1.5 D5/.5 C5/2 D5 E5 G5 E5 D5/4 | E5/1.5 G5/.5 G5/2 E5/1.5 D5/.5 C5/2 D5 E5 D5 C5 C5/4'},
+ {c:'classique',id:'printemps',t:'Le Printemps (Vivaldi), thème',bpm:100,n:'C5 E5 E5 E5 D5/.5 C5/.5 G5/2 G5/.5 F5/.5 E5 E5 E5 D5/.5 C5/.5 G5/2 G5/.5 F5/.5 E5 F5/.5 G5/.5 F5 E5 D5/2'},
+ {c:'classique',id:'gymno',t:'Gymnopédie n° 1 (Satie), début',bpm:66,n:'E5 G5 F5 E5 B4 A4 B4 C5 G4/3 E4/6 | E5 G5 F5 E5 B4 A4 B4 C5 G4/3 B4/3 E5/6'},
+ {c:'classique',id:'prelude',t:'Prélude en do (Bach), arpèges',bpm:72,n:'C4/.5 E4/.5 G4/.5 C5/.5 E5/.5 G4/.5 C5/.5 E5/.5 C4/.5 E4/.5 G4/.5 C5/.5 E5/.5 G4/.5 C5/.5 E5/.5 | C4/.5 D4/.5 A4/.5 D5/.5 F5/.5 A4/.5 D5/.5 F5/.5 C4/.5 D4/.5 A4/.5 D5/.5 F5/.5 A4/.5 D5/.5 F5/.5 | D4 G4/.5 D5/.5 F5/.5 G4/.5 D5/.5 F5/.5 D4 G4/.5 D5/.5 F5/.5 G4/.5 D5/.5 F5/.5 | C4/.5 E4/.5 G4/.5 C5/.5 E5/.5 G4/.5 C5/.5 E5/.5 C4/.5 E4/.5 A4/.5 E5/.5 A5/.5 A4/.5 E5/.5 A5/.5 | C4 E4 G4 C5/4'},
+ {c:'noel',id:'nuit',t:'Douce nuit (Gruber)',bpm:90,n:'G4/1.5 A4/.5 G4 E4/3 G4/1.5 A4/.5 G4 E4/3 | D5/2 D5 B4/3 C5/2 C5 G4/3 | A4/2 A4 C5/1.5 B4/.5 A4 G4/1.5 A4/.5 G4 E4/3 | A4/2 A4 C5/1.5 B4/.5 A4 G4/1.5 A4/.5 G4 E4/3 | D5/2 D5 F5/1.5 D5/.5 B4 C5/3 E5/3 | C5 G4 E4 G4/1.5 F4/.5 D4 C4/6'},
+ {c:'noel',id:'vent',t:'Vive le vent (Jingle Bells)',bpm:120,n:'E5 E5 E5/2 E5 E5 E5/2 E5 G5 C5/1.5 D5/.5 E5/4 | F5 F5 F5/1.5 F5/.5 F5 E5 E5 E5/.5 E5/.5 E5 D5 D5 E5 D5/2 G5/2 | E5 E5 E5/2 E5 E5 E5/2 E5 G5 C5/1.5 D5/.5 E5/4 | F5 F5 F5/1.5 F5/.5 F5 E5 E5 E5/.5 E5/.5 G5 G5 F5 D5 C5/4'},
+ {c:'noel',id:'sapin',t:'Mon beau sapin',bpm:84,n:'G4 C5/.75 C5/.25 C5/1.5 D5/.5 E5/.75 E5/.25 E5/1.5 E5/.5 D5/.5 E5/.5 F5 B4 D5 C5/2 | G5/.5 G5/.5 E5/.5 A5/1.5 G5/.5 G5/.5 F5/.5 F5/1.5 F5/.5 F5/.5 D5/.5 G5/1.5 F5/.5 F5/.5 E5/.5 E5/1.5 | G4 C5/.75 C5/.25 C5/1.5 D5/.5 E5/.75 E5/.25 E5/1.5 E5/.5 D5/.5 E5/.5 F5 B4 D5 C5/3'},
+ {c:'noel',id:'joy',t:'Joie dans le monde (Joy to the World)',bpm:96,n:'C5/2 B4/1.5 A4/.5 G4/3 F4 E4/2 D4/2 C4/3 | G4 A4/3 A4 B4/3 B4 C5/5 | C5 C5 B4 A4 G4 G4/1.5 F4/.5 E4 C5 C5 B4 A4 G4 G4/1.5 F4/.5 E4 | E4 E4 E4 E4 E4/.5 F4/.5 G4/3 F4/.5 E4/.5 D4 D4 D4 D4/.5 E4/.5 F4/3 E4/.5 D4/.5 | C4 C5/2 A4 G4/1.5 F4/.5 E4 F4 E4/2 D4/2 C4/4'},
+ {c:'noel',id:'wish',t:'We Wish You a Merry Christmas',bpm:120,n:'G4 C5 C5/.5 D5/.5 C5/.5 B4/.5 A4 A4 A4 D5 D5/.5 E5/.5 D5/.5 C5/.5 B4 G4 G4 E5 E5/.5 F5/.5 E5/.5 D5/.5 C5 A4 G4/.5 G4/.5 A4 D5 B4 C5/3'},
+ {c:'monde',id:'grace',t:'Amazing Grace',bpm:80,n:'G4 C5/2 E5/.5 C5/.5 E5/2 D5 C5/2 A4 G4/2 | G4 C5/2 E5/.5 C5/.5 E5/2 D5 G5/5 | E5 G5/1.5 E5/.5 G5/.5 E5/.5 C5/2 G4 A4/1.5 C5/.5 C5/.5 A4/.5 G4/2 | G4 C5/2 E5/.5 C5/.5 E5/2 D5 C5/5'},
+ {c:'monde',id:'revoir',t:'Ce n’est qu’un au revoir (Auld Lang Syne)',bpm:80,n:'G4 C5/1.5 C5/.5 C5 E5 D5/1.5 C5/.5 D5 E5 C5/1.5 C5/.5 E5 G5 A5/3 | A5 G5/1.5 E5/.5 E5 C5 D5/1.5 C5/.5 D5 E5 C5/1.5 A4/.5 A4 G4 C5/3'},
+ {c:'monde',id:'sakura',t:'Sakura (Japon)',bpm:70,key:57,n:'A5 A5 B5/2 A5 A5 B5/2 | A5 B5 C6 B5 A5 B5/.5 A5/.5 F5/2 | E5 C5 E5 F5 E5 E5/.5 C5/.5 B4/2 | A5 B5 C6 B5 A5 B5/.5 A5/.5 F5/2 | E5 C5 E5 F5 E5 E5/.5 C5/.5 B4/2 | A5 A5 B5/2 A5 A5 B5/2 | E5 F5 B5/.5 A5/.5 F5 E5/4'},
+ {c:'monde',id:'kumbaya',t:'Kumbaya',bpm:80,n:'C5 E5 G5/2 G5 G5 A5 A5 G5/3 | C5 E5 G5/2 G5 G5 F5 E5 D5/3 | C5 E5 G5/2 G5 G5 A5 A5 G5/3 | F5 E5 D5 D5 C5/4'}
+];
+const CATS=[['methode','Leçons'],['lire','Lire les notes (au hasard)'],['comptine','Comptines'],['classique','Classique'],['noel','Noël'],['monde','Airs traditionnels'],['zen','Détente'],['berceuse','Berceuses'],['ballade','Valses et ballades'],['folk','Celtique'],['blues','Blues doux'],['voyage','Orient'],['rythme','Baroque et marches']];
+const PC={C:0,D:2,E:4,F:5,G:7,A:9,B:11},LET='CDEFGAB',FRL=['do','ré','mi','fa','sol','la','si'];
+const FR={do:'C','ré':'D',re:'D',mi:'E',fa:'F',sol:'G',la:'A',si:'B'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+function parse(txt,sh=0){
+ const out=[],rests=[],bad=[];let t=0;
+ for(const tok of txt.split(/[\s|]+/)){
+  if(!tok)continue;
+  const x=tok.match(/^(-|(?:do|ré|re|mi|fa|sol|la|si|[a-g])(?:#|♯|b|♭)?\d)(?::(\d))?(?:\/(\d*[.,]?\d+))?$/i);
+  const d=x&&x[3]?parseFloat(x[3].replace(',','.')):1;
+  if(!x||!(d>0)){bad.push(tok);continue}
+  if(x[1]==='-'){rests.push({t,d});t+=d;continue}
+  const y=x[1].match(/^(.+?)(#|♯|b|♭)?(\d)$/),L=FR[y[1].toLowerCase()]||y[1].toUpperCase(),a=!y[2]?0:/[#♯]/.test(y[2])?1:-1,o=+y[3]+sh;
+  const m=(o+1)*12+PC[L]+a;
+  if(m<48||m>96){bad.push(tok);continue}
+  out.push({m,d,t,a,p:o*7+LET.indexOf(L),f:x[2]});t+=d;
+ }
+ return {notes:out,rests,bad,len:t};
+}
+/* airs de l'appli kalimba : descendus d'une octave quand tout est au-dessus du do5 */
+const BUILTIN=[...METHODE.map(s=>({...s,c:'methode'})),...LECTURE.map(s=>({...s,c:'lire'})),...PIANO,
+ ...KAL.filter(s=>!['menuet','gymno'].includes(s.id)).map(s=>{
+  const p=parse(s.n),k=MES[s.id],ts=k?k[0]:/^o_(valse|celtique|berceuse|baroque)/.test(s.id)?3:/^o_/.test(s.id)?4:0,pu=k&&k[1]||0;
+  return {...s,sh:Math.min(...p.notes.map(n=>n.m))>=72?-1:0,ts,pu}})];
+const ORDER=Object.fromEntries(CATS.map(([c],i)=>[c,i]));BUILTIN.sort((a,b)=>ORDER[a.c]-ORDER[b.c]);
+
+const K='piano.v1';
+let S={not:'fr',names:true,knames:true,hint:true,oct:false,sens:5,tempo:{},cur:'l1',custom:[],loop:false,done:{}};
+try{const s=JSON.parse(localStorage.getItem(K)||'null');if(s)S={...S,...s}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const getSong=id=>S.custom.find(s=>s.id===id)||BUILTIN.find(s=>s.id===id)||BUILTIN[0];
+const acc=a=>a>0?'♯':a<0?'♭':'';
+const name=n=>(S.not==='fr'?FRL[n.p%7]:LET[n.p%7])+acc(n.a);
+const SH=[0,0,1,1,2,3,3,4,4,5,5,6],isB=m=>[1,3,6,8,10].includes(m%12);
+const keyName=m=>name({p:SH[m%12],a:isB(m)?1:0});
+
+let song,notes=[],rests=[],len=0,idx=0,mode='idle',errs=0,miss=0,lo=60,hi=83;
+const reading=()=>song.c==='lire';
+
+/* ---- portée ---- */
+const X=[];
+function drawScore(){
+ const h=6,ps=notes.map(n=>n.p),pmax=Math.max(40,...ps)+1,pmin=Math.min(28,...ps),top=24;
+ const y=p=>top+(pmax-p)*h,names=S.names&&!reading(),H=y(pmin)+(names?34:14),x5=y(38),x1=y(30);
+ const lines=w=>[30,32,34,36,38].map(p=>`<line class="sl" x1="0" x2="${w}" y1="${y(p)}" y2="${y(p)}"/>`).join('');
+ const ts=song.ts,pu=song.pu||0,txt=ts===1.5?[3,8]:ts?[ts,4]:null;
+ $('head').innerHTML=`<svg viewBox="0 0 ${txt?74:52} ${H}">${lines(80)}<text class="mus" x="4" y="${y(32)}" font-size="${h*8}" fill="var(--ink)">\u{1D11E}</text>${txt?txt.map((n,i)=>`<text x="60" y="${y(i?30:34)-1}" text-anchor="middle" font-size="25" font-weight="700" fill="var(--ink)">${n}</text>`).join(''):''}</svg>`;
+ let x=26,out='',alt={},bar=ts?(pu||ts):Infinity;X.length=0;
+ const ev=[...notes.map((n,i)=>({...n,i})),...rests.map(r=>({...r,rest:1}))].sort((a,b)=>a.t-b.t);
+ for(const n of ev){
+  while(n.t>=bar-1e-6){out+=`<line class="sl" x1="${x-16}" x2="${x-16}" y1="${x5}" y2="${x1}"/>`;x+=10;bar+=ts;alt={}}
+  const adv=30+22*Math.min(3,Math.sqrt(n.d));
+  if(n.rest){out+=`<text class="mus" x="${x-5}" y="${y(34)}" font-size="${h*7}" fill="var(--mute)">${n.d>=1?'\u{1D13D}':'\u{1D13E}'}</text>`;x+=adv-8;continue}
+  const need=(alt[n.p]||0)!==n.a;if(need){alt[n.p]=n.a;x+=10}
+  X[n.i]=x;const Y=y(n.p),b=n.d>=4?4:n.d>=2?2:n.d>=1?1:n.d>=.5?.5:.25,up=n.p<34,sx=up?x+6.6:x-6.6,sy=up?Y-38:Y+38;
+  let g=`<rect class="band" x="${x-19}" y="0" width="38" height="${H}" rx="8"/>`;
+  for(let p=28;p>=n.p;p-=2)g+=`<line class="st" x1="${x-12}" x2="${x+12}" y1="${y(p)}" y2="${y(p)}" stroke-width="1.3"/>`;
+  for(let p=40;p<=n.p;p+=2)g+=`<line class="st" x1="${x-12}" x2="${x+12}" y1="${y(p)}" y2="${y(p)}" stroke-width="1.3"/>`;
+  if(need)g+=`<text class="mus" x="${x-22}" y="${Y}" font-size="${h*5.4}">${n.a>0?'♯':n.a<0?'♭':'♮'}</text>`;
+  g+=b>=2?`<ellipse class="st" cx="${x}" cy="${Y}" rx="6.6" ry="4.4" fill="none" stroke-width="2.4" transform="rotate(-18 ${x} ${Y})"/>`:`<ellipse cx="${x}" cy="${Y}" rx="7.4" ry="5.2" transform="rotate(-18 ${x} ${Y})"/>`;
+  if(b<4)g+=`<line class="st" x1="${sx}" x2="${sx}" y1="${Y}" y2="${sy}" stroke-width="1.6"/>`;
+  for(let k=0;k<(b===.5?1:b===.25?2:0);k++){const s=up?1:-1,f=sy+s*k*9;g+=`<path class="st" d="M${sx} ${f}q2 ${8*s} 8 ${11*s}q3 ${5*s} 0 ${11*s}" fill="none" stroke-width="2.2"/>`}
+  if(Math.abs(n.d/b-1.5)<.01)g+=`<circle cx="${x+13}" cy="${Y-(n.p%2?0:3)}" r="2.2"/>`;
+  if(names)g+=`<text class="nm" x="${x}" y="${H-7}">${name(n)}</text>`;
+  if(n.f)g+=`<text class="fg" x="${x}" y="15">${n.f}</text>`;
+  out+=`<g class="n" data-i="${n.i}">${g}</g>`;x+=adv;
+ }
+ $('sc').innerHTML=`<svg viewBox="0 0 ${x} ${H}">${lines(x-8)}<line class="sl" x1="${x-8}" x2="${x-8}" y1="${x5}" y2="${x1}" style="stroke-width:4"/>${out}</svg>`;
+ W=x;VH=H;size();
+}
+let W=1,VH=1;
+function size(){
+ const box=$('sc').clientHeight,hh=Math.min(300,box);
+ for(const s of document.querySelectorAll('.score svg')){const v=s.viewBox.baseVal;s.style.height=hh+'px';s.style.width=v.width*hh/VH+'px'}
+ center(false);
+}
+function center(sm=true){
+ const s=$('sc'),k=Math.min(300,s.clientHeight)/VH,x=X[Math.min(idx,notes.length-1)]*k;
+ s.scrollTo({left:x-s.clientWidth*.35,behavior:sm&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});
+}
+/* ---- clavier ---- */
+function drawKeys(){
+ const ms=notes.map(n=>n.m);lo=Math.min(...ms);hi=Math.max(...ms);
+ while(![0,5].includes(lo%12))lo--;
+ const wc=()=>{let c=0;for(let m=lo;m<=hi;m++)if(!isB(m))c++;return c};
+ while(wc()<14||![4,11].includes(hi%12))hi++;
+ const w=100/wc();let i=0,h='';
+ for(let m=lo;m<=hi;m++){
+  const b=isB(m),st=b?`left:${i*w-w*.31}%;width:${w*.62}%`:`left:${i*w}%;width:${w}%`;if(!b)i++;
+  h+=`<button class="key ${b?'b':'w'}" data-m="${m}" style="${st}" tabindex="-1" aria-label="${keyName(m)}${Math.floor(m/12)-1}"><i></i><span>${S.knames&&!b&&!reading()?keyName(m):''}</span></button>`;
+ }
+ $('keys').innerHTML=h;
+}
+const keyEl=m=>$('keys').querySelector(`[data-m="${m}"]`);
+function update(){
+ document.querySelectorAll('#sc .n').forEach(g=>{const i=+g.dataset.i;g.classList.toggle('done',i<idx);g.classList.toggle('cur',i===idx)});
+ center();
+ $('prog').textContent=`${Math.min(idx,notes.length)} / ${notes.length}`;
+ const n=notes[idx],show=n&&(mode==='listen'||(reading()?miss>=2:S.hint||miss>=2));
+ for(const k of $('keys').children){
+  const on=!!show&&+k.dataset.m===n.m;k.classList.toggle('tgt',on);
+  const f=k.firstChild;f.className=on&&n.f?'f':'';f.textContent=on&&n.f||'';
+  if(isB(+k.dataset.m))k.lastChild.textContent=on&&!reading()?name(n):'';
+ }
+}
+function flash(m,cls){const k=keyEl(m);if(!k)return;k.classList.remove('hit','bad');k.classList.add(cls);clearTimeout(k._f);k._f=setTimeout(()=>k.classList.remove(cls),230)}
+function status(h){$('status').innerHTML=h}
+
+function renderSongs(){
+ const o=s=>`<option value="${esc(s.id)}">${S.done[s.id]?'✓ ':''}${esc(s.t)}</option>`;
+ $('song').innerHTML=(S.custom.length?`<optgroup label="Mes morceaux">${S.custom.map(o).join('')}</optgroup>`:'')+CATS.map(([c,l])=>`<optgroup label="${l}">${BUILTIN.filter(s=>s.c===c).map(o).join('')}</optgroup>`).join('');
+ $('song').value=song.id;
+}
+function load(id){
+ stopListen();song=getSong(id);S.cur=song.id;save();
+ let n=song.n;
+ if(reading()){const p=song.pool.split(' ');let last='';n=Array.from({length:20},()=>{let x;do x=p[Math.floor(Math.random()*p.length)];while(x===last);return last=x}).join(' ')}
+ const p=parse(n,song.sh||0);notes=p.notes;rests=p.rests;len=p.len;idx=errs=miss=0;
+ const tp=S.tempo[song.id]||song.bpm||80;$('tempo').value=tp;$('tempoV').textContent=$('tempo').value+' noires/min';
+ drawScore();drawKeys();renderSongs();update();fillEditor();intro();
+}
+function intro(){status(micOn?'Micro actif. Joue la note rouge sur ton piano.':song.tip?esc(song.tip):reading()?'Lis la note rouge et joue-la. La touche s\'allume après deux erreurs.':'Joue la touche rouge : le morceau avance à chaque bonne note.')}
+function restart(){stopListen();if(reading()&&idx)load(song.id);else{idx=errs=miss=0;update();intro()}}
+function finish(){
+ const e=errs,d=document.createElement('div');d.className='done-msg';d.innerHTML=`<span>Bravo, terminé ! ${e?e+' erreur'+(e>1?'s':''):'Sans faute'}</span>`;
+ document.body.appendChild(d);S.done[song.id]=1;save();renderSongs();
+ const s=song;setTimeout(()=>{d.remove();if(song===s&&idx>=notes.length)restart()},2200);
+}
+function hear(m){
+ if(mode==='listen'||idx>=notes.length)return;
+ const n=notes[idx],ok=m===n.m||(S.oct&&m%12===n.m%12);
+ if(ok){flash(m,'hit');idx++;miss=0;if(reading())status(`Oui, c'était <strong>${name(n)}</strong>.`);else status('Bien !')}
+ else{errs++;miss++;flash(m,'bad');status(m%12===n.m%12?`Bonne note, mais trop ${m<n.m?'grave':'aiguë'} : change d'octave.`:`Joué : <strong>${keyName(m)}</strong>`+(reading()&&miss<2?'. Essaie encore.':` · attendu : <strong>${name(n)}</strong>`))}
+ update();if(ok&&idx>=notes.length)finish();return ok;
+}
+
+/* ---- son de piano : partiels légèrement inharmoniques, double décroissance, bruit de marteau ---- */
+let ac=null,out=null;const bufs={};
+function audio(){
+ if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();out=ac.createDynamicsCompressor();out.connect(ac.destination)}
+ if(ac.state==='suspended')ac.resume();return ac;
+}
+function tone(m){
+ if(bufs[m])return bufs[m];
+ const a=audio(),sr=a.sampleRate,f=440*2**((m-69)/12),N=Math.round(sr*3),b=a.createBuffer(1,N,sr),d=b.getChannelData(0),B=.0003*2**((m-60)/14);
+ for(let h=1;h<=14;h++){
+  const fh=f*h*Math.sqrt(1+B*h*h);if(fh>sr*.42||fh>9000)break;
+  const w=2*Math.PI*fh/sr,c=2*Math.cos(w),A=Math.pow(h,-1.25)*(h%7?1:.3)*Math.exp(-h*(m-48)/160);
+  const r1=Math.exp(-(2.2+h*.9)*2**((m-60)/20)/sr),r2=Math.exp(-(.7+h*.25)*2**((m-60)/20)/sr);
+  let s1=Math.sin(-w),s2=Math.sin(-2*w),e1=.7*A,e2=.3*A;
+  for(let i=0;i<N;i++){const s=c*s1-s2;s2=s1;s1=s;d[i]+=s*(e1+e2);e1*=r1;e2*=r2}
+ }
+ let lp=0;for(let i=0;i<sr*.03;i++){lp+=.12*(Math.random()*2-1-lp);d[i]+=lp*.5*(1-i/(sr*.03))}
+ let mx=0;for(const v of d)mx=Math.max(mx,Math.abs(v));
+ for(let i=0;i<N;i++)d[i]=d[i]/mx*Math.min(1,i/(sr*.002))*Math.min(1,(N-i)/(sr*.3));
+ return bufs[m]=b;
+}
+function play(m,dur){
+ const a=audio(),s=a.createBufferSource(),g=a.createGain();s.buffer=tone(m);s.connect(g);g.connect(out);g.gain.value=.5;s.start();
+ if(dur)damp({g},dur);return {g};
+}
+function damp(v,after=0){if(!v)return;const t=ac.currentTime+after;v.g.gain.setTargetAtTime(0,t,.09)}
+
+/* ---- écoute ---- */
+let lt=null;
+function listen(){
+ if(mode==='listen'){stopListen();intro();return}
+ audio();if(idx>=notes.length)idx=0;miss=0;setMode('listen');status('Écoute : le morceau avance tout seul.');
+ const spb=()=>60/(+$('tempo').value);
+ const step=()=>{
+  if(mode!=='listen')return;
+  if(idx>=notes.length){idx=0;if(S.loop){update();lt=setTimeout(step,spb()*1000)}else{stopListen();update();intro()}return}
+  const n=notes[idx],next=notes[idx+1]?notes[idx+1].t:len;update();play(n.m,n.d*spb());
+  lt=setTimeout(()=>{idx++;step()},(next-n.t)*spb()*1000);
+ };
+ step();
+}
+function stopListen(){clearTimeout(lt);if(mode==='listen')setMode('idle')}
+function setMode(m){
+ mode=m;const b=$('bListen');b.classList.toggle('on',m==='listen');
+ b.querySelector('svg').innerHTML=m==='listen'?'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>':'<path d="M7 4v16l13-8z"/>';
+ b.querySelector('.t').textContent=m==='listen'?'Pause':'Écouter';$('bMic').classList.toggle('on',micOn);
+}
+
+/* ---- micro ---- */
+let micOn=false,stream=null,an=null,buf=null,raf=0,lastSnd=0,hist=[],eh=[],pend=null,lastOn=0;
+const G0=48,G1=124,HARM=[[0,1],[12,.8],[19,.6],[24,.5]];
+async function toggleMic(){
+ if(micOn){micOn=false;cancelAnimationFrame(raf);stream?.getTracks().forEach(t=>t.stop());$('meter').style.width=0;setMode(mode);intro();return}
+ try{
+  const a=audio();stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  an=a.createAnalyser();an.fftSize=4096;a.createMediaStreamSource(stream).connect(an);buf=new Float32Array(4096);
+  micOn=true;hist=[];eh=[];pend=null;try{await navigator.wakeLock?.request('screen')}catch(e){}
+  setMode(mode);if(mode!=='listen')intro();micLoop();
+ }catch(e){micOn=false;setMode(mode);status('<strong>Micro bloqué ici.</strong> Autorise le micro pour ce site dans Chrome (icône à gauche de l\'adresse), puis réessaie.')}
+}
+let hann=null,cos=null;
+/* amplitude de chaque demi-ton (Goertzel, fenêtre de Hann) */
+function spec(b,sr){
+ const N=b.length;if(!hann){hann=new Float32Array(N);for(let i=0;i<N;i++)hann[i]=.5-.5*Math.cos(2*Math.PI*i/(N-1));cos=[];for(let m=G0;m<=G1;m++)cos.push(2*Math.cos(2*Math.PI*440*2**((m-69)/12)/sr))}
+ return cos.map(c=>{let s1=0,s2=0;for(let i=0;i<N;i++){const s=b[i]*hann[i]+c*s1-s2;s2=s1;s1=s}return Math.sqrt(Math.max(0,s1*s1+s2*s2-c*s1*s2))});
+}
+/* note la plus plausible : somme pondérée des 4 premiers harmoniques, pour ne pas confondre une note et son octave */
+function best(e){
+ let b=-1,bv=0,tot=0;for(const v of e)tot+=v;
+ for(let j=0;j<=96-G0;j++){let s=0;for(const [k,w] of HARM)s+=w*(e[j+k]||0);if(e[j]<.12*s)continue;if(s>bv){bv=s;b=j}}
+ return {m:b+G0,v:bv,tot};
+}
+function micLoop(){
+ if(!micOn)return;raf=requestAnimationFrame(micLoop);
+ an.getFloatTimeDomainData(buf);const N=buf.length,now=performance.now();
+ let s=0;for(let i=N-1024;i<N;i++)s+=buf[i]*buf[i];const rms=Math.sqrt(s/1024);
+ $('meter').style.width=Math.min(100,rms*400)+'%';
+ const floor=hist.length?Math.min(...hist.map(h=>h[1])):rms;
+ hist.push([now,rms]);while(hist.length&&now-hist[0][0]>70)hist.shift();
+ if(!pend){eh.push([now,buf.slice()]);while(eh.length>1&&now-eh[1][0]>70)eh.shift()}
+ if(mode==='listen'||now-lastSnd<700){pend=null;return}
+ if(!pend&&rms>.03*Math.pow(.62,S.sens-1)&&rms>floor*1.35&&now-lastOn>150){lastOn=now;pend={t:now,base:eh[0][1]}}
+ if(!pend||now-pend.t<95)return;
+ const e=spec(buf,ac.sampleRate),b0=spec(pend.base,ac.sampleRate);pend=null;eh=[];
+ let r=best(e.map((v,i)=>Math.max(0,v-b0[i])));
+ if(r.v<.12*e.reduce((a,b)=>a+b,0))r=best(e);
+ if(r.m<G0||!r.v)return;
+ hear(r.m);
+}
+/* ---- MIDI ---- */
+$('bMidi').onclick=async()=>{
+ try{
+  const a=await navigator.requestMIDIAccess(),bind=()=>{let k=0;for(const i of a.inputs.values()){k++;i.onmidimessage=ev=>{const [c,m,v]=ev.data;if((c&240)===144&&v)hear(m)}}$('midiS').textContent=k?`Connecté : ${[...a.inputs.values()].map(i=>i.name).join(', ')}`:'Aucun piano détecté : branche-le et allume-le.'};
+  bind();a.onstatechange=bind;
+ }catch(e){$('midiS').textContent='MIDI refusé ou indisponible : utilise Chrome ou Edge et accepte l\'autorisation.'}
+};
+/* ---- jeu à l'écran et au clavier ---- */
+const held={};
+function press(id,m){lastSnd=performance.now();damp(held[id]);held[id]=play(m);if(mode==='listen')flash(m,'hit');else hear(m)}
+function release(id){if(held[id]){damp(held[id],.15);delete held[id]}}
+$('keys').addEventListener('pointerdown',e=>{const k=e.target.closest('.key');if(!k)return;e.preventDefault();press('p'+e.pointerId,+k.dataset.m)});
+for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>release('p'+e.pointerId));
+const CODES={KeyA:0,KeyW:1,KeyS:2,KeyE:3,KeyD:4,KeyF:5,KeyT:6,KeyG:7,KeyY:8,KeyH:9,KeyU:10,KeyJ:11,KeyK:12,KeyO:13,KeyL:14,KeyP:15,Semicolon:16};
+addEventListener('keydown',e=>{
+ if(e.key==='Escape'){$('panel').hidden=true;return}
+ if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||!$('panel').hidden||e.target.closest('input,textarea'))return;
+ const c=CODES[e.code];if(c===undefined)return;e.preventDefault();
+ press(e.code,Math.max(60,12*Math.floor(Math.min(...notes.map(n=>n.m))/12))+c);
+});
+addEventListener('keyup',e=>release(e.code));
+$('sc').onclick=e=>{const g=e.target.closest('.n');if(!g)return;stopListen();idx=+g.dataset.i;miss=0;update()};
+/* ---- éditeur ---- */
+let editId=null;
+function fillEditor(){const c=S.custom.includes(song);editId=c?song.id:null;if(c){$('cTitle').value=song.t;$('cNotes').value=song.n}$('cDel').hidden=!c;$('cErr').textContent=''}
+$('cNew').onclick=()=>{editId=null;$('cTitle').value=$('cNotes').value=$('cErr').textContent='';$('cDel').hidden=true;$('cTitle').focus()};
+$('cSave').onclick=()=>{
+ const t=$('cTitle').value.trim()||'Sans titre',n=$('cNotes').value.trim(),p=parse(n);
+ if(p.bad.length||!p.notes.length){$('cErr').textContent=p.bad.length?'Non reconnu ou hors clavier : '+p.bad.slice(0,8).join(' '):'Aucune note reconnue.';return}
+ if(editId)Object.assign(S.custom.find(c=>c.id===editId),{t,n});else{editId='c'+Date.now();S.custom.push({id:editId,t,n,bpm:80})}
+ load(editId);$('cErr').textContent='Enregistré dans ce navigateur.';
+};
+$('cDel').onclick=()=>{const b=$('cDel');if(b.textContent==='Supprimer'){b.textContent='Confirmer la suppression';setTimeout(()=>b.textContent='Supprimer',3000);return}
+ S.custom=S.custom.filter(c=>c.id!==editId);b.textContent='Supprimer';load('l1')};
+/* ---- réglages ---- */
+const redraw=()=>{save();drawScore();drawKeys();update()};
+for(const k of ['names','knames','hint','oct','loop']){$(k).checked=S[k];$(k).onchange=e=>{S[k]=e.target.checked;redraw()}}
+const seg=()=>{for(const b of $('segNot').children)b.classList.toggle('on',b.dataset.v===S.not)};seg();
+$('segNot').onclick=e=>{const v=e.target.dataset.v;if(v){S.not=v;seg();redraw()}};
+$('sens').value=S.sens;$('sens').oninput=e=>{S.sens=+e.target.value;save()};
+$('tempo').oninput=e=>{S.tempo[song.id]=+e.target.value;$('tempoV').textContent=e.target.value+' noires/min';save()};
+$('bSet').onclick=()=>{$('panel').hidden=false;$('bClose').focus()};$('bClose').onclick=()=>{$('panel').hidden=true};
+$('panel').onclick=e=>{if(e.target.id==='panel')$('panel').hidden=true};
+$('song').onchange=e=>{load(e.target.value);e.target.blur()};
+$('bListen').onclick=listen;$('bMic').onclick=toggleMic;$('bRestart').onclick=restart;
+$('bHint').onclick=()=>{const n=notes[idx];if(n&&mode!=='listen'){lastSnd=performance.now();play(n.m,1)}};
+$('bFull').onclick=async()=>{try{if(document.fullscreenElement){await document.exitFullscreen();return}await document.documentElement.requestFullscreen();try{await screen.orientation.lock('landscape')}catch(e){}}catch(e){status('Plein écran refusé ici : tourne simplement le téléphone à l\'horizontale.')}};
+const ro=new ResizeObserver(size);ro.observe($('sc'));
+setMode('idle');load(S.cur);
+window.PIANO={get idx(){return idx},get notes(){return notes},get mode(){return mode},get song(){return song},all:BUILTIN,parse,load,tone,best,spec};
+}
+</script><script>if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body></html>
